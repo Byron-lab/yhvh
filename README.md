@@ -1,0 +1,22 @@
+# yhvh
+
+## PIM VIII — Postulación Mattú Arú
+
+Dossier de trabajo para la **VIII edición del Programa de Incentivos a la Música** de SAYCE
+(convocatoria 01 sep – 05 oct 2026).
+
+| Documento | Contenido |
+|---|---|
+| [`docs/pim-viii/01-analisis-bases.md`](docs/pim-viii/01-analisis-bases.md) | Análisis de las bases oficiales: montos, plazos, requisitos, restricciones y las dos trampas prácticas del formulario |
+| [`docs/pim-viii/02-patrones-ganadores.md`](docs/pim-viii/02-patrones-ganadores.md) | Serie histórica de las ediciones II–VII, aritmética del reparto de premios y patrones de los proyectos ganadores |
+| [`docs/pim-viii/03-estrategia-mattu-aru.md`](docs/pim-viii/03-estrategia-mattu-aru.md) | Estrategia: categoría, monto, diseño del proyecto, rubros y enlaces |
+| [`docs/pim-viii/04-borrador-descripcion.md`](docs/pim-viii/04-borrador-descripcion.md) | Borrador del campo de descripción, calibrado a 2.135 caracteres |
+| [`docs/pim-viii/05-presupuesto.csv`](docs/pim-viii/05-presupuesto.csv) | Presupuesto en dos tramos (núcleo 1.500 / expansión 1.500) |
+| [`docs/pim-viii/06-cronograma.csv`](docs/pim-viii/06-cronograma.csv) | Cronograma de ejecución dic 2026 – ago 2027 |
+| [`docs/pim-viii/07-checklist.md`](docs/pim-viii/07-checklist.md) | Checklist de envío |
+
+### Resumen en tres líneas
+
+- **USD 72.000** repartidos en 6 categorías de **USD 12.000** cada una; premios fijos de **1.500 o 3.000**. El fondo bajó 20% frente a las tres ediciones anteriores.
+- Históricamente **75–91% de los premios fueron de USD 1.500**: el jurado financia muchos proyectos pequeños. Proyección para esta edición: **36–42 ganadores**, tasa de éxito ~9–12%.
+- Para Mattú Arú: categoría **Jazz/Académico/Experimental**, aplicar a **3.000** con presupuesto partido, y poner al frente los **acuerdos de coautoría con los cantores shuar y achuar** — es el argumento que mejor le habla a una sociedad de gestión de derechos.

@@ -1,0 +1,15 @@
+Tramo,Rubro,Detalle,Cantidad,Valor unitario USD,Subtotal USD
+NUCLEO,Honorarios artisticos,Cantores shuar/achuar invitados (coautores) - sesiones de grabacion,2,200,400
+NUCLEO,Servicio de grabacion,Estudio en Macas - 3 sesiones,3,100,300
+NUCLEO,Produccion musical,Produccion y edicion de 4 obras,4,62.50,250
+NUCLEO,Mezcla,Mezcla de 4 obras,4,75,300
+NUCLEO,Mastering,Mastering de 4 obras,4,37.50,150
+NUCLEO,Arte,Diseno de portada y arte del EP,1,100,100
+NUCLEO,SUBTOTAL NUCLEO,,,,1500
+EXPANSION,Pieza audiovisual,Direccion y realizacion de 1 video,1,600,600
+EXPANSION,Postproduccion,Postproduccion de video y visuales para vivo,1,300,300
+EXPANSION,Fotografia y EPK,Sesion fotografica y kit de prensa,1,200,200
+EXPANSION,Distribucion y registro,Distribucion digital y registro de obras,1,100,100
+EXPANSION,Promocion,Rueda de prensa y gira de medios (10% del total),1,300,300
+EXPANSION,SUBTOTAL EXPANSION,,,,1500
+TOTAL,TOTAL SOLICITADO,,,,3000
