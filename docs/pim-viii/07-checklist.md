@@ -29,7 +29,7 @@
 - [ ] Tramo de 1.500 autosuficiente: el EP se termina igual si otorgan el premio menor
 
 ## Enlaces (mínimo 3 de 5)
-- [ ] 1. Demo/maqueta del EP nuevo
+- [ ] 1. Demo/maqueta del EP nuevo — **mezclada, no un bosquejo crudo** (el jurado es internacional y de ingeniería de sonido)
 - [ ] 2. «Ritos de la Selva» (Spotify / Apple Music)
 - [ ] 3. Registro en vivo o visuales
 - [ ] 4. Nota de prensa (Expreso)

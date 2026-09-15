@@ -11,7 +11,7 @@ La política de egreso de red de esta sesión **bloquea `sayce.com.ec`** (403 de
 | II | USD 150.000 | 44 | — | USD 3.409 |
 | III | USD 54.000 | 33 | 301 | USD 1.636 |
 | V | USD 90.000 | 48 | +330 | USD 1.875 |
-| VI | USD 90.000 (15.000/cat.) | — | — | — |
+| VI | USD 90.000 (15.000/cat.) | — | +300 | — |
 | VII | USD 90.000 (15.000/cat.) | — | — | — |
 | **VIII** | **USD 72.000 (12.000/cat.)** | **?** | **?** | **?** |
 
@@ -42,9 +42,21 @@ Con 12.000 por categoría, los repartos posibles van de 4 ganadores (todos de 3.
 
 **Estimación: 36–42 ganadores** (rango absoluto 24–48).
 
-Tasa de éxito histórica: 11,0% (III) y ~14,5% (V). Con el fondo recortado y una base de socios que crece, **lo esperable este año es 9–12%**.
+Tasa de éxito histórica: 11,0% (III) y ~14,5% (V). El volumen de postulaciones se mantiene estable alrededor de las 300–330 (301 en la III, +330 en la V, +300 en la VI). Con el fondo recortado y una base de socios que crece, **lo esperable este año es 9–12%**.
 
-## 4. Qué tienen en común los ganadores (evidencia + inferencia)
+## 4. Quién decide, y qué dice SAYCE que pesa
+
+Tres datos de las páginas de las ediciones VI y VII que cambian cómo hay que escribir la postulación:
+
+**a) El jurado es internacional y de industria, no local.** En el PIM VI figura **Rafa Sardina** —productor, mezclador e ingeniero español radicado en Los Ángeles, 19 Grammy y Latin Grammy, con créditos de Stevie Wonder, Michael Jackson, Lady Gaga, Rosalía, Shakira, Luis Miguel y Alejandro Sanz— junto a perfiles como **Sergio Vivar** (cantautor y productor guayaquileño, conservatorio Antonio Neumane e ingeniería de sonido en Italia). No es un comité de amigos de la escena: son profesionales que escuchan calidad de producción.
+
+**b) SAYCE dice explícitamente que la trayectoria y la popularidad no cuentan.** En sus propias páginas del PIM: *los ganadores son seleccionados por un jurado internacional en base a la calidad y solidez de la propuesta, **sin importar trayectoria ni popularidad***. Esto concuerda con el artículo 4 de las bases («el único criterio… la calidad del proyecto y el monto solicitado»). Consecuencia directa: **el número de oyentes no suma y no tenerlos no resta. La maqueta y la solidez del plan cargan con todo el peso.**
+
+**c) El anuncio es notariado.** Los ganadores, los montos y la lista de jurados por categoría se difunden en video con el presidente de SAYCE (Juan Fernando Velasco) y una notaria (Dra. Paola Andrade). No hay canal lateral que gestionar: el único punto de influencia es el formulario.
+
+> Nota de precisión: Velasco aparece en las páginas del PIM por su rol de presidente y vocero del anuncio. Las bases de la VIII edición **prohíben** expresamente que el presidente y los miembros del Consejo Directivo y del Comité de Monitoreo integren el jurado calificador.
+
+## 5. Qué tienen en común los ganadores (evidencia + inferencia)
 
 **a) Un entregable concreto, nombrado y verificable.** El caso mejor documentado que encontré: Denisse Lalama ganó Rock/Alternativo con **un disco con título — «Adelhaid»**, no con «un proyecto de grabación». Esto es estructural, no estético: el 50% final se paga *contra entrega del material que avale la consecución del proyecto*, así que un jurado premia lo que puede verificar en 2027.
 
@@ -54,9 +66,11 @@ Tasa de éxito histórica: 11,0% (III) y ~14,5% (V). Con el fondo recortado y un
 
 **d) Proyectos ya arrancados.** SAYCE dice explícitamente que se puede postular con un proyecto avanzado y que el material avanzado enriquece la postulación. El patrón es: *no* se premia una idea en blanco, se destraba algo que ya existe y está parado por falta de plata.
 
-**e) Escala modesta y realista.** Consecuencia directa del punto 2: los proyectos que ganan son los que se ejecutan de verdad con 1.500 dólares. Un plan que solo funciona con 3.000 es frágil ante el patrón de reparto.
+**e) La producción del demo es el filtro real.** Si un ingeniero de mezcla con 19 Grammy está en la sala, un demo mal grabado pesa más en contra que cualquier carencia de trayectoria. Invertir en que la maqueta suene bien es la mejor relación esfuerzo/probabilidad de toda la postulación.
 
-## 5. Lectura de la competencia por categoría (inferencia, no dato)
+**f) Escala modesta y realista.** Consecuencia directa del punto 2: los proyectos que ganan son los que se ejecutan de verdad con 1.500 dólares. Un plan que solo funciona con 3.000 es frágil ante el patrón de reparto.
+
+## 6. Lectura de la competencia por categoría (inferencia, no dato)
 
 El reparto plano de 12.000 por categoría es informativo: **Jazz/Académico/Experimental tiene el mismo dinero que Urbano o Pop, con casi seguridad muchas menos postulaciones.** No tengo el desglose oficial de postulantes por categoría —no está publicado en las fuentes que pude alcanzar—, pero la asimetría entre volumen de escena y presupuesto igualado es la palanca estadística más grande del concurso.
 

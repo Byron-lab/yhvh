@@ -48,7 +48,21 @@ La condición es el patrón histórico: **75–91% de los premios fueron de 1.50
 
 Esto hace tres cosas a la vez: le muestra al jurado que el dinero está pensado y no inflado (el criterio de las bases es *calidad **y monto solicitado***), le da permiso para otorgar 1.500 sin descalificarte, y deja el proyecto listo para firmar en cualquiera de los dos escenarios.
 
-## 4. El proyecto que conviene presentar
+## 4. Lo que cambia al saber quién juzga
+
+Las páginas de las ediciones VI y VII revelan tres cosas que reordenan las prioridades (detalle en `02-patrones-ganadores.md`, §4):
+
+**El jurado es internacional y de industria.** En el PIM VI participó Rafa Sardina —19 Grammy y Latin Grammy, mezclas para Michael Jackson, Rosalía, Lady Gaga— junto a productores ecuatorianos con formación de conservatorio e ingeniería de sonido. Tres consecuencias para Mattú Arú:
+
+1. **La maqueta tiene que sonar bien.** No terminada, pero sí bien capturada y con una mezcla decente. Ante oídos así, una grabación pobre hunde una idea buena. Si hay que elegir dónde poner esfuerzo estas tres semanas, es acá.
+2. **La arutrónica viaja.** Un jurado internacional lee sin fricción el cruce «canto ancestral + electrónica contemporánea»: es un lenguaje con referentes globales. Ese cruce, que en un jurado de folclor local podría leerse como desvío, acá se lee como propuesta.
+3. **Escribir para alguien que no conoce Ecuador.** Nada de dar por sentado qué es Macas, qué es un anent o qué significa shuar y achuar. Una línea de contexto por concepto, sin folclorizar.
+
+**SAYCE dice, en sus propias páginas, que los ganadores se eligen «sin importar trayectoria ni popularidad».** Esto es liberador y exigente a la vez: los números de streaming no suman y su ausencia no resta, pero tampoco hay dónde esconderse. Reformulación práctica: *Ritos de la Selva* y la nota de Expreso **no van como credencial de fama**, van como **prueba de que este proyecto termina y publica lo que empieza** — que es lo que le importa a quien paga el 50% final contra entrega.
+
+**El anuncio de ganadores es notariado** (video con el presidente de SAYCE y una notaria, con la lista de jurados por categoría). No hay gestión lateral posible ni conviene intentarla: el formulario es el único punto de influencia.
+
+## 5. El proyecto que conviene presentar
 
 **Un EP con nombre, número de obras cerrado y fecha.** No «una serie de sencillos», no «un proceso de investigación». El 50% final se cobra contra entrega.
 
@@ -60,7 +74,7 @@ El jurado trabaja para una **sociedad de gestión de derechos de autor**. Un pro
 
 Esto además responde por adelantado la pregunta incómoda del FAQ («¿puedo aplicar con una canción que no es de mi autoría?» → sí, con permiso del autor y detallando la participación propia). Llegar con eso resuelto elimina el único flanco serio de la postulación.
 
-## 5. Los rubros prohibidos y cómo no chocar con ellos
+## 6. Los rubros prohibidos y cómo no chocar con ellos
 
 Prohibido: **viajes, viáticos, pauta, compra de equipos**. Promoción ≤ 30%.
 
@@ -70,7 +84,7 @@ Esto es un problema de diseño real para un proyecto que graba en territorio ama
 - Alquiler o servicio de terceros en vez de compra de equipos.
 - Si hay viajes propios, van como **contraparte propia** del proyecto (financiamiento parcial), no como gasto del premio.
 
-## 6. Los 5 enlaces (mínimo 3 obligatorios)
+## 7. Los 5 enlaces (mínimo 3 obligatorios)
 
 Orden sugerido, del más fuerte al de apoyo:
 
@@ -82,12 +96,12 @@ Orden sugerido, del más fuerte al de apoyo:
 
 Reglas de higiene: nada que caduque (WeTransfer queda descartado), Drive en «cualquiera con el enlace», y **probar los 5 desde una ventana de incógnito** antes de enviar. Un enlace caído es una descalificación silenciosa: sin enlaces el jurado no puede evaluar.
 
-## 7. Calendario de trabajo hasta el 5 de octubre
+## 8. Calendario de trabajo hasta el 5 de octubre
 
 | Fecha | Qué |
 |---|---|
 | Semana del 15 sep | Confirmar afiliación SAYCE. Descargar plantillas de cronograma y presupuesto de la web |
-| Semana del 22 sep | Grabar/montar la maqueta del EP. Conversar y firmar coautorías con los cantores |
+| Semana del 22 sep | **Grabar y mezclar decentemente la maqueta** (máxima prioridad: el jurado es de ingenieros). Conversar y firmar coautorías con los cantores |
 | Semana del 29 sep | Llenar formulario, subir enlaces, verificar todo en incógnito |
 | **1–2 oct** | **Enviar.** No el 5 |
 

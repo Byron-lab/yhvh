@@ -19,4 +19,5 @@ Dossier de trabajo para la **VIII edición del Programa de Incentivos a la Músi
 
 - **USD 72.000** repartidos en 6 categorías de **USD 12.000** cada una; premios fijos de **1.500 o 3.000**. El fondo bajó 20% frente a las tres ediciones anteriores.
 - Históricamente **75–91% de los premios fueron de USD 1.500**: el jurado financia muchos proyectos pequeños. Proyección para esta edición: **36–42 ganadores**, tasa de éxito ~9–12%.
+- El jurado es **internacional y de industria** (en el PIM VI participó Rafa Sardina, 19 Grammy) y SAYCE declara que elige «sin importar trayectoria ni popularidad»: **la calidad de la maqueta y la solidez del plan cargan con todo el peso**.
 - Para Mattú Arú: categoría **Jazz/Académico/Experimental**, aplicar a **3.000** con presupuesto partido, y poner al frente los **acuerdos de coautoría con los cantores shuar y achuar** — es el argumento que mejor le habla a una sociedad de gestión de derechos.
