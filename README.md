@@ -14,10 +14,12 @@ Dossier de trabajo para la **VIII edición del Programa de Incentivos a la Músi
 | [`docs/pim-viii/05-presupuesto.csv`](docs/pim-viii/05-presupuesto.csv) | Presupuesto en dos tramos (núcleo 1.500 / expansión 1.500) |
 | [`docs/pim-viii/06-cronograma.csv`](docs/pim-viii/06-cronograma.csv) | Cronograma de ejecución dic 2026 – ago 2027 |
 | [`docs/pim-viii/07-checklist.md`](docs/pim-viii/07-checklist.md) | Checklist de envío |
+| [`docs/pim-viii/08-categoria-jazz-datos-duros.md`](docs/pim-viii/08-categoria-jazz-datos-duros.md) | **Datos oficiales del PIM VI en Jazz/Académico/Experimental**: los 7 ganadores con sus montos, los jurados y el perfil de proyecto que gana |
 
 ### Resumen en tres líneas
 
 - **USD 72.000** repartidos en 6 categorías de **USD 12.000** cada una; premios fijos de **1.500 o 3.000**. El fondo bajó 20% frente a las tres ediciones anteriores.
-- Históricamente **75–91% de los premios fueron de USD 1.500**: el jurado financia muchos proyectos pequeños. Proyección para esta edición: **36–42 ganadores**, tasa de éxito ~9–12%.
-- El jurado es **internacional y de industria** (en el PIM VI participó Rafa Sardina, 19 Grammy) y SAYCE declara que elige «sin importar trayectoria ni popularidad»: **la calidad de la maqueta y la solidez del plan cargan con todo el peso**.
+- Globalmente **75–91% de los premios fueron de USD 1.500**, pero **en Jazz/Académico/Experimental el 43% fueron de 3.000**: en el PIM VI esa categoría repartió 15.000 entre solo 7 ganadores. Este año quedan ahí **5–6 plazas, 2–3 de ellas de USD 3.000**.
+- El patrón de esa categoría es **fusión de material propio sostenida por investigación y oficio compositivo** (Ecuameica, Jazçur Quartet, Chonta Madre). Nadie ha trabajado con material amazónico shuar/achuar: el espacio está libre.
+- El jurado es **internacional y de industria**; el de esta categoría en el PIM VI fueron **dos pianistas-compositores-arregladores de jazz y orquesta** (Alex Mercado, Adrian Werum). SAYCE declara que elige «sin importar trayectoria ni popularidad»: **la maqueta y la solidez compositiva cargan con todo el peso**.
 - Para Mattú Arú: categoría **Jazz/Académico/Experimental**, aplicar a **3.000** con presupuesto partido, y poner al frente los **acuerdos de coautoría con los cantores shuar y achuar** — es el argumento que mejor le habla a una sociedad de gestión de derechos.

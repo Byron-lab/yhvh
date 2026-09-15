@@ -11,11 +11,13 @@ La política de egreso de red de esta sesión **bloquea `sayce.com.ec`** (403 de
 | II | USD 150.000 | 44 | — | USD 3.409 |
 | III | USD 54.000 | 33 | 301 | USD 1.636 |
 | V | USD 90.000 | 48 | +330 | USD 1.875 |
-| VI | USD 90.000 (15.000/cat.) | — | +300 | — |
+| VI | USD 90.000 (15.000/cat.) | 44 (probable) | +300 | — |
 | VII | USD 90.000 (15.000/cat.) | — | — | — |
 | **VIII** | **USD 72.000 (12.000/cat.)** | **?** | **?** | **?** |
 
 Acumulado que declara SAYCE en la página del PIM VIII: **+250 proyectos y +USD 690.000** desde 2019.
+
+*Sobre el «44» de la VI edición:* aparece como cifra destacada en la página del PIM VI, pero no pude confirmar que sea el número de ganadores. Si lo fuera, la aritmética da 16 premios de 3.000 y 28 de 1.500 — un 36% en el monto mayor, que continuaría la tendencia al alza (9% en la III, 25% en la V). Tomarlo como indicio, no como dato.
 
 **Dato duro nº 1: el fondo bajó 20% respecto de las tres ediciones anteriores** (90.000 → 72.000; de 15.000 a 12.000 por categoría). La VIII es la edición más competitiva desde la III.
 
@@ -30,6 +32,8 @@ Como solo existen dos montos (1.500 y 3.000), el número de cada uno se despeja 
 → 12 premios de 3.000 (25%) y 36 de 1.500 (75%).
 
 > **Entre el 75% y el 91% de los premios históricos fueron de USD 1.500.** El jurado sistemáticamente prefiere financiar más proyectos con menos plata cada uno.
+
+> ⚠️ **Este promedio global NO se cumple en Jazz/Académico/Experimental.** Con los datos oficiales del PIM VI (ver `08-categoria-jazz-datos-duros.md`), en esa categoría el **43%** de los premios fueron de USD 3.000. El promedio de arriba está dominado por las categorías masivas. Para la decisión de Mattú Arú manda el dato de la categoría, no el global.
 
 (La II edición promedia 3.409 porque tenía otra estructura: categorías con bolsas desiguales de 20.000 y 30.000. No es comparable.)
 

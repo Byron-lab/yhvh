@@ -24,14 +24,15 @@ Las dos ⚠️ son exactamente lo que hay que resolver en el formulario.
 
 ## 2. Categoría: Jazz/Académico/Experimental
 
-**Recomendación: postular en JAZZ / ACADÉMICO / EXPERIMENTAL.**
+**Recomendación: postular en JAZZ / ACADÉMICO / EXPERIMENTAL.** Los datos oficiales del PIM VI (`08-categoria-jazz-datos-duros.md`) confirman esta elección con números, no con intuición.
 
 Por qué:
 
 1. **Encaje literal.** El desglose oficial de esa categoría incluye «Música Electrónica Experimental», «Avant-Garde» y «Noise». La arutrónica cabe ahí sin forzar nada.
-2. **Aritmética de la competencia.** Misma bolsa de USD 12.000 que Urbano o Pop, con una escena postulante mucho menor (ver `02-patrones-ganadores.md`, §5). Es la mejor relación plata/competidores del concurso.
-3. **En Folclor se compite contra el canon.** Música Nacional/Folclor lista «Música Indígena» y «Música Tradicional», así que el encaje también existiría; pero ahí el proyecto entra a competir con pasillo, pasacalle y sanjuanito ante tres jurados especializados en tradición, donde la capa electrónica se puede leer como alejamiento de la raíz. En Experimental, esa misma capa es el mérito.
-4. **El riesgo de equivocarse es bajo.** Las bases facultan al jurado a reasignar de oficio un proyecto a la categoría que corresponda. No es una decisión irreversible.
+2. **Aritmética de la competencia — ahora confirmada con datos oficiales.** En el PIM VI esta categoría repartió sus USD 15.000 entre **solo 7 ganadores, 3 de ellos con el premio de 3.000 (43%)**, muy por encima del promedio global histórico. Con 12.000 este año quedan **5 o 6 plazas, de las cuales 2 o 3 son de USD 3.000**. Misma bolsa que Urbano o Pop, con una escena postulante mucho menor: la mejor relación plata/competidores del concurso.
+3. **El perfil de los ganadores es el de Mattú Arú.** Gary Almeida ganó 3.000 con *Ecuameica*, una fusión investigada de estilos tradicionales ecuatorianos (pasacalle, albazo, fox incaico) y jamaiquinos (ska, reggae, mento), con fase previa de investigación de contexto histórico. Carlos Iturralde ganó otros 3.000: bajista de Jazçur Quartet —ritmos nacionales cruzados con Brasil, Bolivia y Argentina— y del grupo experimental Chonta Madre. Natalia Luzuriaga, 1.500, es investigadora de música tradicional ecuatoriana y creación colectiva. **La categoría premia fusión de material propio sostenida por investigación y oficio compositivo.** Y ninguno de los ganadores identificables trabajó con material amazónico shuar/achuar ni con coautoría de los cantores: ese espacio está libre.
+4. **En Folclor se compite contra el canon.** Música Nacional/Folclor lista «Música Indígena» y «Música Tradicional», así que el encaje también existiría; pero ahí el proyecto entra a competir con pasillo, pasacalle y sanjuanito ante tres jurados especializados en tradición, donde la capa electrónica se puede leer como alejamiento de la raíz. En Experimental, esa misma capa es el mérito.
+5. **El riesgo de equivocarse es bajo.** Las bases facultan al jurado a reasignar de oficio un proyecto a la categoría que corresponda. No es una decisión irreversible.
 
 *Contra-argumento honesto:* si el peso del proyecto se pone en el canto shuar/achuar como patrimonio vivo más que en la producción electrónica, Folclor es defendible y tiene tres jurados (más diversidad de criterio, menos riesgo de un único evaluador hostil). La decisión debe seguir a dónde esté el centro de gravedad real del EP que se va a entregar.
 
@@ -39,7 +40,9 @@ Por qué:
 
 El FAQ oficial es explícito: si aplicas a 3.000, el jurado puede otorgarte 1.500. **No hay penalización por pedir el monto mayor**, así que pedir 3.000 domina a pedir 1.500 — con una condición.
 
-La condición es el patrón histórico: **75–91% de los premios fueron de 1.500**. Y si te dan 1.500 «deberás modificar el proyecto antes de firmar el contrato». Un proyecto que solo funciona a 3.000 llega a noviembre con un problema.
+La condición es el patrón histórico. Pero acá hay que corregir lo que te dije antes: el «75–91% de los premios son de 1.500» es el promedio **global**, y **no se cumple en esta categoría** — en el PIM VI, 3 de 7 premios de Jazz/Académico/Experimental fueron de 3.000. Pedir el monto mayor acá es una apuesta razonable, no optimismo.
+
+Aun así, si te dan 1.500 «deberás modificar el proyecto antes de firmar el contrato». Un proyecto que solo funciona a 3.000 llega a noviembre con un problema.
 
 **La jugada:** presupuesto explícitamente partido en
 
@@ -50,17 +53,23 @@ Esto hace tres cosas a la vez: le muestra al jurado que el dinero está pensado 
 
 ## 4. Lo que cambia al saber quién juzga
 
-Las páginas de las ediciones VI y VII revelan tres cosas que reordenan las prioridades (detalle en `02-patrones-ganadores.md`, §4):
+Ahora sabemos quién juzgó **esta categoría** en el PIM VI, y es más específico de lo que suponíamos:
 
-**El jurado es internacional y de industria.** En el PIM VI participó Rafa Sardina —19 Grammy y Latin Grammy, mezclas para Michael Jackson, Rosalía, Lady Gaga— junto a productores ecuatorianos con formación de conservatorio e ingeniería de sonido. Tres consecuencias para Mattú Arú:
+**Alex Mercado** — pianista y compositor de jazz mexicano, álbumes *Paisajes* y *Symbiosis* (elogiado por Downbeat), North Sea Jazz Festival 2018 junto a Pat Metheny y Pharoah Sanders, arreglista de la obertura orquestal del concierto de Elton John en Chichén Itzá.
+**Adrian Werum** — director de orquesta y pianista alemán, con trabajos en Broadway (*Dance of the Vampires*) y nº 1 en las listas clásicas alemanas en 2017.
 
-1. **La maqueta tiene que sonar bien.** No terminada, pero sí bien capturada y con una mezcla decente. Ante oídos así, una grabación pobre hunde una idea buena. Si hay que elegir dónde poner esfuerzo estas tres semanas, es acá.
-2. **La arutrónica viaja.** Un jurado internacional lee sin fricción el cruce «canto ancestral + electrónica contemporánea»: es un lenguaje con referentes globales. Ese cruce, que en un jurado de folclor local podría leerse como desvío, acá se lee como propuesta.
-3. **Escribir para alguien que no conoce Ecuador.** Nada de dar por sentado qué es Macas, qué es un anent o qué significa shuar y achuar. Una línea de contexto por concepto, sin folclorizar.
+**Los dos son pianistas-compositores-arregladores de formación jazz y orquestal. Ninguno viene de la electrónica de club.** Esto obliga a un giro de encuadre que ya apliqué al borrador:
 
-**SAYCE dice, en sus propias páginas, que los ganadores se eligen «sin importar trayectoria ni popularidad».** Esto es liberador y exigente a la vez: los números de streaming no suman y su ausencia no resta, pero tampoco hay dónde esconderse. Reformulación práctica: *Ritos de la Selva* y la nota de Expreso **no van como credencial de fama**, van como **prueba de que este proyecto termina y publica lo que empieza** — que es lo que le importa a quien paga el 50% final contra entrega.
+1. **El mérito va en la composición y el arreglo, no en el groove.** Estas personas escuchan armonía, estructura, desarrollo temático y orquestación. Un track pensado como pista de DJ se lee como material delgado; una obra con desarrollo compositivo se lee como música.
+2. **El anent como material temático, no como sample.** La forma más fuerte de presentar el proyecto ante este perfil es: *tomo un canto, transcribo y analizo su material melódico y rítmico, y de ahí se deriva toda la obra*. Eso es exactamente lo que un arreglista quiere oír, y además es verdad.
+3. **La maqueta tiene que estar bien capturada y bien mezclada.** No terminada, pero sí sin excusas técnicas. Es donde mejor rinde el esfuerzo de estas tres semanas.
+4. **Escribir para alguien que no conoce Ecuador.** Ni Mercado ni Werum son ecuatorianos. Una línea de contexto por concepto (Macas, anent, shuar, achuar), sin folclorizar y sin dar nada por sentado.
 
-**El anuncio de ganadores es notariado** (video con el presidente de SAYCE y una notaria, con la lista de jurados por categoría). No hay gestión lateral posible ni conviene intentarla: el formulario es el único punto de influencia.
+*Advertencia:* el jurado cambia en cada edición y no está publicado quién juzgará la VIII. Esto es una lectura de **qué tipo de perfil convoca SAYCE** para esta categoría, no una certeza sobre los evaluadores de este año. La buena noticia es que el giro que impone —más composición, más fundamento— funciona bien con cualquier jurado.
+
+**SAYCE dice, en sus propias páginas, que los ganadores se eligen «sin importar trayectoria ni popularidad».** Los números de streaming no suman y su ausencia no resta. Reformulación práctica: *Ritos de la Selva* y la nota de Expreso **no van como credencial de fama**, van como **prueba de que este proyecto termina y publica lo que empieza** — que es lo que le importa a quien paga el 50% final contra entrega.
+
+**El anuncio de ganadores es notariado** (video con el presidente de SAYCE y una notaria, con la lista de jurados por categoría). No hay gestión lateral posible: el formulario es el único punto de influencia.
 
 ## 5. El proyecto que conviene presentar
 

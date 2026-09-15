@@ -6,6 +6,11 @@
 - [ ] Sin sanción de derechos políticos y sociales
 - [ ] Sin vínculo con Consejo Directivo / Comité de Monitoreo / Presidencia
 
+## Encuadre (jurado de la categoría: pianistas-compositores-arregladores)
+- [ ] La descripción lidera con **composición e investigación**, no con la pista de baile
+- [ ] El anent se presenta como **material temático**, no como sample
+- [ ] Contexto explicado para alguien que no conoce Ecuador (Macas, anent, shuar, achuar)
+
 ## Contenido del proyecto
 - [ ] Título del EP definido
 - [ ] Número de obras cerrado (4)
@@ -29,7 +34,7 @@
 - [ ] Tramo de 1.500 autosuficiente: el EP se termina igual si otorgan el premio menor
 
 ## Enlaces (mínimo 3 de 5)
-- [ ] 1. Demo/maqueta del EP nuevo — **mezclada, no un bosquejo crudo** (el jurado es internacional y de ingeniería de sonido)
+- [ ] 1. Demo/maqueta del EP nuevo — **mezclada, no un bosquejo crudo**, y que muestre **desarrollo compositivo**, no solo groove (el jurado de esta categoría son pianistas-arregladores de jazz y orquesta)
 - [ ] 2. «Ritos de la Selva» (Spotify / Apple Music)
 - [ ] 3. Registro en vivo o visuales
 - [ ] 4. Nota de prensa (Expreso)
