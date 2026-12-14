@@ -221,29 +221,29 @@
 05 Synth/Synthesizer                         AIR Compressor → AIR Para EQ → AIR Delay
 05 Synth/Vowels                              AIR Talk Box
     Q1 'AA [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.35 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.35 Trigger Max
     Q2 'AE [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.44 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.44 Trigger Max
     Q3 'EE [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.57 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.57 Trigger Max
     Q4 'EH [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.63 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.63 Trigger Max
     Q5 'UH [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.85 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.85 Trigger Max
     Q6 'OH [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.86 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.86 Trigger Max
     Q7 'AU [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.20 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.20 Trigger Max
     Q8 'OU [M][T]'                  [momentáneo]
-        - AIR Talk Box · p10 0.00→1.00 conmuta
-        - AIR Talk Box · p0 0.00→0.09 salta
+        - AIR Talk Box · p10 0.00→1.00 Toggle
+        - AIR Talk Box · p0 0.00→0.09 Trigger Max
 06 Voice/Basic Vocal                         AIR Para EQ → AIR Compressor → AIR Delay → AIR Reverb
     Q1 'Audio 001 (Low Cut Freq)'  
         - AIR Para EQ · p0 0.00→1.00
@@ -319,15 +319,15 @@
 07 Performance/Crossover Phaser Break        AIR Phaser → AIR Kill EQ → AIR Delay
 07 Performance/Crossover Phasor Delay        AIR Phaser → AIR Kill EQ → AIR Delay
     Q1 'Low Kill [T]'              
-        - AIR Kill EQ · p0 0.00→1.00 conmuta
+        - AIR Kill EQ · p0 0.00→1.00 Toggle
     Q2 'Mid Kill [T]'              
-        - AIR Kill EQ · p1 0.00→1.00 conmuta
+        - AIR Kill EQ · p1 0.00→1.00 Toggle
     Q3 'High Kill [T]'             
-        - AIR Kill EQ · p2 0.00→1.00 conmuta
+        - AIR Kill EQ · p2 0.00→1.00 Toggle
     Q5 'Phasor Enable [T]'         
-        - ON/OFF insert1 (AIR Phaser) conmuta
+        - ON/OFF insert1 (AIR Phaser) Toggle
     Q6 'Delay Enable [T]'          
-        - ON/OFF insert3 (AIR Delay) conmuta
+        - ON/OFF insert3 (AIR Delay) Toggle
     Q7 'Delay Mix'                 
         - AIR Delay · p9 0.00→1.00
     Q8 'Delay Feedback'            
@@ -348,17 +348,17 @@
         - AIR Filter · p5 0.00→1.00
         - AIR Filter · p5 0.00→1.00
     Q7 'Comb On [T]'               
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
     Q8 'Comb Pitch'                
         - XYFX · p4 0.00→1.00
         - XYFX · p5 0.69→0.69
 07 Performance/DJ Master Channel             AIR Filter → AIR Reverb → AIR Kill EQ
     Q1 'Low Kill [T]'              
-        - AIR Kill EQ · p0 0.00→1.00 conmuta
+        - AIR Kill EQ · p0 0.00→1.00 Toggle
     Q2 'Mid Kill [T]'              
-        - AIR Kill EQ · p1 0.00→1.00 conmuta
+        - AIR Kill EQ · p1 0.00→1.00 Toggle
     Q3 'High Kill [T]'             
-        - AIR Kill EQ · p2 0.00→1.00 conmuta
+        - AIR Kill EQ · p2 0.00→1.00 Toggle
     Q5 'Lpf Cutoff'                
         - AIR Filter · p4 0.00→1.00
     Q6 'Lpf Resonance'             
@@ -381,65 +381,65 @@
 07 Performance/Moving LoFi                   AIR Lo-Fi → AIR Filter Gate
 07 Performance/Repeat Stop Delay             XYFX → XYFX → AIR Diff Delay (off)
     Q1 'Beat Repeat 4th [M][T]'     [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
         - XYFX · p4 0.43→0.43
         - XYFX · p5 0.90→0.90
     Q2 'Beat Repeat 8th [M][T]'     [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
         - XYFX · p4 0.56→0.56
         - XYFX · p5 0.90→0.90
     Q3 'Beat Repeat 16th [M][T]'    [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
         - XYFX · p4 0.69→0.69
         - XYFX · p5 0.90→0.90
     Q4 'Beat Repeat 32nd [M][T]'    [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
         - XYFX · p4 0.80→0.80
         - XYFX · p5 0.90→0.90
     Q5 'Turntable Fast [M][T]'      [momentáneo]
         - XYFX · p4 0.57→0.57
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
     Q6 'Turntable Slow [M][T]'      [momentáneo]
         - XYFX · p4 0.22→0.22
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
     Q7 'Delay 8th [M]'              [momentáneo]
-        - AIR Diff Delay · p1 0.00→0.41 salta
-        - ON/OFF insert3 (AIR Diff Delay) conmuta
+        - AIR Diff Delay · p1 0.00→0.41 Trigger Max
+        - ON/OFF insert3 (AIR Diff Delay) Toggle
     Q8 'Delay 16th [M]'             [momentáneo]
-        - AIR Diff Delay · p1 0.00→0.28 salta
-        - ON/OFF insert3 (AIR Diff Delay) conmuta
+        - AIR Diff Delay · p1 0.00→0.28 Trigger Max
+        - ON/OFF insert3 (AIR Diff Delay) Toggle
 07 Performance/Repeat Stop Washout           XYFX → XYFX → AIR Filter (off) → AIR Reverb
     Q1 'Beat Repeat 4th [M][T]'     [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
-        - XYFX · p4 0.43→0.43 conmuta
-        - XYFX · p5 0.90→0.90 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
+        - XYFX · p4 0.43→0.43 Toggle
+        - XYFX · p5 0.90→0.90 Toggle
     Q2 'Beat Repeat 8th [M][T]'     [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
-        - XYFX · p4 0.56→0.56 conmuta
-        - XYFX · p5 0.90→0.90 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
+        - XYFX · p4 0.56→0.56 Toggle
+        - XYFX · p5 0.90→0.90 Toggle
     Q3 'Beat Repeat 16th [M][T]'    [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
-        - XYFX · p4 0.69→0.69 conmuta
-        - XYFX · p5 0.90→0.90 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
+        - XYFX · p4 0.69→0.69 Toggle
+        - XYFX · p5 0.90→0.90 Toggle
     Q4 'Beat Repeat 32nd [M][T]'    [momentáneo]
-        - XYFX · p0 0.00→1.00 conmuta
-        - XYFX · p4 0.80→0.80 conmuta
-        - XYFX · p5 0.90→0.90 conmuta
+        - XYFX · p0 0.00→1.00 Toggle
+        - XYFX · p4 0.80→0.80 Toggle
+        - XYFX · p5 0.90→0.90 Toggle
     Q5 'Turntable Fast [M][T]'      [momentáneo]
-        - XYFX · p4 0.57→0.57 conmuta
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.57→0.57 Toggle
+        - XYFX · p0 0.00→1.00 Toggle
     Q6 'Turntable Slow [M][T]'      [momentáneo]
-        - XYFX · p4 0.22→0.22 conmuta
-        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.22→0.22 Toggle
+        - XYFX · p0 0.00→1.00 Toggle
     Q7 'Wash Out [M]'               [momentáneo]
         - AIR Filter · p4 0.00→1.00
-        - ON/OFF insert3 (AIR Filter) conmuta
+        - ON/OFF insert3 (AIR Filter) Toggle
         - AIR Filter · p3 0.00→0.42
         - AIR Reverb · p8 0.00→1.00
         - AIR Reverb · p4 0.00→1.00
     Q8 'Wash Out'                  
         - AIR Filter · p4 0.00→1.00
-        - ON/OFF insert3 (AIR Filter) conmuta
+        - ON/OFF insert3 (AIR Filter) Toggle
         - AIR Filter · p3 0.00→0.42
         - AIR Reverb · p8 0.00→1.00
         - AIR Reverb · p4 0.00→1.00
@@ -460,72 +460,72 @@
         - AIR Para EQ · p17 0.50→0.00
         - AIR Para EQ · p13 0.50→0.00
     Q2 'Preset 1 [Tr]'             
-        - AIR Lo-Fi · p0 0.99→1.00 salta
-        - AIR Lo-Fi · p4 0.98→1.00 salta
-        - AIR Lo-Fi · p15 0.48→0.50 salta
-        - AIR Lo-Fi · p1 0.00→0.01 salta
-        - AIR Lo-Fi · p2 0.00→0.01 salta
-        - AIR Lo-Fi · p3 0.00→0.01 salta
-        - AIR Lo-Fi · p6 0.65→0.66 salta
-        - AIR Lo-Fi · p7 0.65→0.66 salta
-        - AIR Lo-Fi · p10 0.83→0.83 salta
-        - AIR Lo-Fi · p9 0.99→1.00 salta
-        - AIR Lo-Fi · p8 0.00→0.01 salta
-        - AIR Lo-Fi · p11 0.50→0.51 salta
-        - AIR Lo-Fi · p12 0.84→0.85 salta
-        - AIR Lo-Fi · p13 0.52→0.53 salta
-        - AIR Lo-Fi · p14 0.00→0.01 salta
+        - AIR Lo-Fi · p0 0.99→1.00 Trigger Max
+        - AIR Lo-Fi · p4 0.98→1.00 Trigger Max
+        - AIR Lo-Fi · p15 0.48→0.50 Trigger Max
+        - AIR Lo-Fi · p1 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p2 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p3 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p6 0.65→0.66 Trigger Max
+        - AIR Lo-Fi · p7 0.65→0.66 Trigger Max
+        - AIR Lo-Fi · p10 0.83→0.83 Trigger Max
+        - AIR Lo-Fi · p9 0.99→1.00 Trigger Max
+        - AIR Lo-Fi · p8 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p11 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p12 0.84→0.85 Trigger Max
+        - AIR Lo-Fi · p13 0.52→0.53 Trigger Max
+        - AIR Lo-Fi · p14 0.00→0.01 Trigger Max
     Q3 'Preset 2 [Tr]'             
-        - AIR Lo-Fi · p0 0.68→0.69 salta
-        - AIR Lo-Fi · p4 0.65→0.66 salta
-        - AIR Lo-Fi · p15 0.50→0.51 salta
-        - AIR Lo-Fi · p1 0.00→0.01 salta
-        - AIR Lo-Fi · p2 0.00→0.01 salta
-        - AIR Lo-Fi · p3 0.50→0.51 salta
-        - AIR Lo-Fi · p6 0.25→0.26 salta
-        - AIR Lo-Fi · p7 0.25→0.26 salta
-        - AIR Lo-Fi · p5 0.99→1.00 salta
-        - AIR Lo-Fi · p10 0.00→0.01 salta
-        - AIR Lo-Fi · p9 0.49→0.50 salta
-        - AIR Lo-Fi · p8 0.00→0.01 salta
-        - AIR Lo-Fi · p11 0.50→0.51 salta
-        - AIR Lo-Fi · p12 0.35→0.36 salta
-        - AIR Lo-Fi · p13 0.36→0.37 salta
-        - AIR Lo-Fi · p14 0.50→0.51 salta
+        - AIR Lo-Fi · p0 0.68→0.69 Trigger Max
+        - AIR Lo-Fi · p4 0.65→0.66 Trigger Max
+        - AIR Lo-Fi · p15 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p1 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p2 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p3 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p6 0.25→0.26 Trigger Max
+        - AIR Lo-Fi · p7 0.25→0.26 Trigger Max
+        - AIR Lo-Fi · p5 0.99→1.00 Trigger Max
+        - AIR Lo-Fi · p10 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p9 0.49→0.50 Trigger Max
+        - AIR Lo-Fi · p8 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p11 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p12 0.35→0.36 Trigger Max
+        - AIR Lo-Fi · p13 0.36→0.37 Trigger Max
+        - AIR Lo-Fi · p14 0.50→0.51 Trigger Max
     Q4 'Preset 3 [Tr]'             
-        - AIR Lo-Fi · p0 0.32→0.33 salta
-        - AIR Lo-Fi · p4 0.16→0.17 salta
-        - AIR Lo-Fi · p15 0.50→0.51 salta
-        - AIR Lo-Fi · p1 0.98→0.99 salta
-        - AIR Lo-Fi · p2 0.69→0.70 salta
-        - AIR Lo-Fi · p3 0.98→1.00 salta
-        - AIR Lo-Fi · p6 0.22→0.23 salta
-        - AIR Lo-Fi · p7 0.82→0.83 salta
-        - AIR Lo-Fi · p10 0.00→0.01 salta
-        - AIR Lo-Fi · p9 0.49→0.50 salta
-        - AIR Lo-Fi · p8 0.00→0.01 salta
-        - AIR Lo-Fi · p11 0.50→0.51 salta
-        - AIR Lo-Fi · p12 0.36→0.37 salta
-        - AIR Lo-Fi · p13 0.36→0.37 salta
-        - AIR Lo-Fi · p14 0.50→0.51 salta
+        - AIR Lo-Fi · p0 0.32→0.33 Trigger Max
+        - AIR Lo-Fi · p4 0.16→0.17 Trigger Max
+        - AIR Lo-Fi · p15 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p1 0.98→0.99 Trigger Max
+        - AIR Lo-Fi · p2 0.69→0.70 Trigger Max
+        - AIR Lo-Fi · p3 0.98→1.00 Trigger Max
+        - AIR Lo-Fi · p6 0.22→0.23 Trigger Max
+        - AIR Lo-Fi · p7 0.82→0.83 Trigger Max
+        - AIR Lo-Fi · p10 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p9 0.49→0.50 Trigger Max
+        - AIR Lo-Fi · p8 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p11 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p12 0.36→0.37 Trigger Max
+        - AIR Lo-Fi · p13 0.36→0.37 Trigger Max
+        - AIR Lo-Fi · p14 0.50→0.51 Trigger Max
     Q5 'Preset 4 [Tr]'             
-        - AIR Lo-Fi · p0 0.68→0.69 salta
-        - AIR Lo-Fi · p4 0.45→0.46 salta
-        - AIR Lo-Fi · p15 0.99→1.00 salta
-        - AIR Lo-Fi · p1 0.00→0.01 salta
-        - AIR Lo-Fi · p2 0.13→0.14 salta
-        - AIR Lo-Fi · p3 0.29→0.30 salta
-        - AIR Lo-Fi · p6 0.50→0.51 salta
-        - AIR Lo-Fi · p7 0.75→0.76 salta
-        - AIR Lo-Fi · p10 0.00→0.01 salta
-        - AIR Lo-Fi · p9 0.49→0.50 salta
-        - AIR Lo-Fi · p8 0.00→0.01 salta
-        - AIR Lo-Fi · p11 0.50→0.51 salta
-        - AIR Lo-Fi · p12 0.36→0.37 salta
-        - AIR Lo-Fi · p13 0.36→0.37 salta
-        - AIR Lo-Fi · p14 0.50→0.51 salta
+        - AIR Lo-Fi · p0 0.68→0.69 Trigger Max
+        - AIR Lo-Fi · p4 0.45→0.46 Trigger Max
+        - AIR Lo-Fi · p15 0.99→1.00 Trigger Max
+        - AIR Lo-Fi · p1 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p2 0.13→0.14 Trigger Max
+        - AIR Lo-Fi · p3 0.29→0.30 Trigger Max
+        - AIR Lo-Fi · p6 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p7 0.75→0.76 Trigger Max
+        - AIR Lo-Fi · p10 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p9 0.49→0.50 Trigger Max
+        - AIR Lo-Fi · p8 0.00→0.01 Trigger Max
+        - AIR Lo-Fi · p11 0.50→0.51 Trigger Max
+        - AIR Lo-Fi · p12 0.36→0.37 Trigger Max
+        - AIR Lo-Fi · p13 0.36→0.37 Trigger Max
+        - AIR Lo-Fi · p14 0.50→0.51 Trigger Max
     Q6 'Preset Off [Tr]'           
-        - AIR Lo-Fi · p15 0.00→0.00 salta
+        - AIR Lo-Fi · p15 0.00→0.00 Trigger Max
     Q7 'Compression'               
         - AIR Compressor · p6 0.00→1.00
     Q8 'Limit'                     
@@ -553,16 +553,16 @@
 08 LoFi/Sweepy LoFi                          AIR Lo-Fi → HP Filter Sync → AIR Kill EQ → AIR Compressor
 08 LoFi/Telephone and Talkbox                AIR Para EQ → AIR Lo-Fi → AIR Freq Shift → AIR Talk Box (off)
     Q1 'Telephone On [T]'          
-        - ON/OFF insert1 (AIR Para EQ) conmuta
+        - ON/OFF insert1 (AIR Para EQ) Toggle
     Q2 'Telephone Width'           
         - AIR Para EQ · p21 1.00→0.65
         - AIR Para EQ · p0 0.47→0.77
     Q3 'Lofi On [T]'               
-        - ON/OFF insert2 (AIR Lo-Fi) conmuta
+        - ON/OFF insert2 (AIR Lo-Fi) Toggle
     Q4 'Stereo Mix'                
         - AIR Freq Shift · p3 0.00→1.00
     Q5 'Talkbox On [T]'            
-        - ON/OFF insert4 (AIR Talk Box) conmuta
+        - ON/OFF insert4 (AIR Talk Box) Toggle
     Q6 'Talkbox Vowell'            
         - AIR Talk Box · p0 0.00→1.00
     Q7 'Talkbox Formant'           

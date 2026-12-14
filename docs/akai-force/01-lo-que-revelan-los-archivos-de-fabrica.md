@@ -32,12 +32,14 @@ Muchos racks traen inserts **en bypass** (por ejemplo `Infinity`: Reverb (off) �
 Los racks nuevos (formato JSON) guardan un bloque `qlinkFXRackMode` con las **8 perillas Q-Link**. Cada perilla tiene nombre, valor inicial, si es momentánea y **una lista de destinos**. Cada destino lleva su rango de salida, su rango de entrada y su comportamiento. Decodificado:
 
 ### 2.1 Convención de nombres (la usan en todos los racks)
-| Sufijo en el nombre | Significado | Ajuste interno |
+| Sufijo en el nombre | Significado | Ajuste interno | Nombre en el Force (Q-Link Edit, manual v3.7 p. 284–285) |
 |---|---|---|
-| `[M]` | **Momentáneo**: vuelve al soltar | `momentary = 1/2` |
-| `[T]` | **Toggle**: conmuta on/off | `behaviour = 1` |
-| `[Tr]` | **Trigger / snapshot**: salta a valores fijos | `behaviour = 2` |
+| `[M]` | **Momentáneo**: vuelve al soltar | `momentary = 1/2` | botón **Momentary** (+ *Go to Minimum* / *Go to Previous*) |
+| `[T]` | **Toggle**: conmuta on/off | `behaviour = 1` | selector **Toggle → Toggle** |
+| `[Tr]` | **Trigger / snapshot**: salta a valores fijos | `behaviour = 2` | selector **Toggle → Trigger Max** (envía el máximo del rango; con un rango estrecho equivale a "saltar a un valor") |
 | `[M][T]` | Mantener pulsado = efecto ON; soltar = OFF | ambos |
+
+Los otros campos también existen en la pantalla: el rango de salida es **Parameter Range**, el rango invertido es el botón **Flip**, la zona activa de la perilla es **Control Input** (con curva Linear/Logarithmic/Exponential) y los racks guardan sus perillas en el modo Q-Link **Track FX Rack** ("las asignaciones se guardan como parte del preset de FX Rack", p. 287). O sea: **todo lo que hacen los racks de fábrica lo puedes construir tú desde la pantalla**.
 
 Usa esta misma convención en tus proyectos: al ver la pantalla en el escenario sabes al instante qué hace cada control.
 
@@ -49,13 +51,13 @@ Usa esta misma convención en tus proyectos: al ver la pantalla en el escenario 
 2. **Rango limitado = control "a prueba de errores".**
    Casi nunca abren un parámetro entero. `Spring Reverb` va de 0→0.50. `Delay Mix` va de 0→0.50. `Pumper Rate` va de 0.03→0.52. `Amp Tone` va de 0.50→1.0. **El rango útil cabe en el giro completo**, así que en vivo no te pasas.
 
-3. **Rango invertido.**
+3. **Rango invertido (botón Flip).**
    `Lo-Fi Basic` · "Dull": EQ high de **0.50→0** (girar a la derecha *quita* agudos). "Limit": Maximizer de **1.0→0.60**. La perilla siempre significa "más efecto" hacia la derecha, aunque internamente el parámetro baje.
 
-4. **Perilla partida en dos zonas (filtro DJ bipolar).**
+4. **Perilla partida en dos zonas (filtro DJ bipolar; campo Control Input).**
    `DJ Comb` · "Filter [M]": en la mitad izquierda de la perilla (0–0.50) mueve un **pasa-bajos**. En la mitad derecha (0.50–1.0) mueve un **pasa-altos**. En el centro no se oye ningún filtro. Cada mitad además enciende su propio insert.
 
-5. **Perillas como botones de snapshot.**
+5. **Perillas como botones de snapshot (Trigger Max con rangos estrechos).**
    `Lo-Fi Madness` · Q2–Q5 "Preset 1–4 [Tr]": cada uno **salta a 15 valores** del Lo-Fi a la vez (bits, sample rate, ruido, etc.). Q6 "Preset Off" lo apaga. Es una forma de tener "presets" en vivo sin cargar nada.
 
 6. **Beat-repeat por división (botonera rítmica).**

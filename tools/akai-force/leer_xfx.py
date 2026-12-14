@@ -13,8 +13,9 @@ Decodificación de los objetivos de cada perilla (deducida de los racks de fábr
   parameter >= 0x6000 -> slot = (parameter >> 12) - 5  (1..4 = insert 1..4),
                          índice de parámetro = parameter & 0xFFF
   parameter 326..329  -> encendido/apagado (bypass) del insert 1..4
-  behaviour 0 = continuo, 1 = conmutador (on/off), 2 = salto a un valor fijo
-  momentary 0 = queda donde lo dejas, 1/2 = vuelve al soltar
+  behaviour 0 = continuo (Toggle: Off), 1 = Toggle, 2 = Trigger Max  (manual v3.7 p. 285)
+  momentary 0 = queda donde lo dejas, 1/2 = Momentary (Go to Minimum / Go to Previous)
+  controlInputRange = campo Control Input; rango invertido = botón Flip
 """
 import glob, json, os, sys, zlib
 import xml.etree.ElementTree as ET
@@ -54,7 +55,7 @@ def target(t, chain):
     p = t.get("parameter", 0)
     r = t.get("parameterRange", {})
     rng = "%.2f→%.2f" % (r.get("min", 0), r.get("max", 1))
-    beh = {0: "", 1: " conmuta", 2: " salta"}.get(t.get("behaviour", 0), "")
+    beh = {0: "", 1: " Toggle", 2: " Trigger Max"}.get(t.get("behaviour", 0), "")
     ci = t.get("controlInputRange", {})
     if (round(ci.get("min", 0), 2), round(ci.get("max", 1), 2)) != (0, 1):
         beh += "  [solo con la perilla entre %.2f y %.2f]" % (ci.get("min", 0), ci.get("max", 1))

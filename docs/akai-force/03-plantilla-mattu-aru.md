@@ -1,13 +1,13 @@
 # 03 · Plantilla Force para Mattú Arú (Arutrónica / KÁSHI Live)
 
-Aplica lo aprendido en los docs [01](01-lo-que-revelan-los-archivos-de-fabrica.md) y [02](02-sesion-escenas-luces-y-vivo.md) a nuestra forma de crear: cantos *nampet* + electrónica. Es una **propuesta para armar en el Force** y guardarla como plantilla de usuario. No es un archivo listo para cargar.
+Aplica lo aprendido en los docs [01](01-lo-que-revelan-los-archivos-de-fabrica.md) y [02](02-sesion-escenas-luces-y-vivo.md) a nuestra forma de crear: cantos *nampet* + electrónica. Es una **propuesta para armar en el Force** y guardarla como plantilla de usuario (no es un archivo listo para cargar). Los nombres de menú están verificados con el manual v3.7.
 
 ## 1. Pistas (columnas) y colores
 
 | Col | Pista | Tipo | Color | Notas |
 |---|---|---|---|---|
 | 1 | **VOZ nampet** (stems de Kasur) | Audio | 🟡 amarillo | **Exclude from row launch**: la voz manda y no se corta al cambiar de escena |
-| 2 | **VOZ chops** (frases cortadas) | Drum/Keygroup | 🟠 naranja | One-shots, launch quantize 1/4 |
+| 2 | **VOZ chops** (frases cortadas) | Drum/Keygroup | 🟠 naranja | One-shots, launch quantize 1/4. Clips variantes con **Legato** para que la frase siga en su lugar |
 | 3 | **Percusión base** | Drum | 🔴 rojo | Clips de 1 o 4 compases |
 | 4 | **Percusión orgánica** (tambor, shakers, semillas) | Drum | 🟥 rosa | Lado **A** del crossfader |
 | 5 | **Bajo / sub** | Plugin o Keygroup | 🟣 morado | Pocas notas: tónica, 5ª, 7ª (como los arps de Akai) |
@@ -31,11 +31,16 @@ Fila 6  RITO/PICO   todo + FX
 Fila 7  QUIEBRE     corte: solo voz + Wash Out
 Fila 8  SALIDA      texturas, enlace al siguiente tema (cambio de tempo de fila)
 ```
-- **Follow Actions** de fila (3.5+) para los tramos fijos (Espacio → Llamado). Las filas de pico se disparan **a mano**.
-- Usa el **tempo por fila** en la fila 8 para pasar al BPM del tema siguiente.
+- **Follow Action** de fila: fila 1 → *To Next* con *Action Time* 8:0:0, para que el Espacio dé paso solo al Llamado. Las filas de pico se disparan **a mano**.
+- Filas 4 y 5: **To Random (Exclude This)** entre dos variantes, para que la percusión nunca repita igual.
+- Fila 8: **Set Tempo** con el BPM del tema siguiente.
+- **Snapshot** en cada fila: guarda el estado de filtros, sends y macros. Al lanzar la fila 7 (Quiebre), el filtro y la reverb ya están puestos.
+- Para crear filas durante el ensayo: **Insert 8** abre el bloque del tema e **Insert & Capture** guarda una combinación improvisada que funcionó.
 - Intensidad visual: los colores de las filas 1–2 apagados y de la 6 encendidos. La matriz muestra el arco de energía.
 
-## 3. Las 8 perillas maestras (Q-Link, modo Project)
+## 3. Las 8 perillas maestras (Q-Link modo **Project 1**)
+
+Se arman en **Q-Link Edit → Q-Links → Mode: Project 1** con Learn y las opciones Range, Flip y Control Input. Para Q1, en el **Control Input** del destino LPF pon la zona 0–50 % y en el del HPF 50–100 %. Configura *Project Defaults → Default Q-Link Mode = Project 1* para que el show arranque con estas perillas.
 
 Siguiendo la plantilla de Akai: color → tiempo → espacio, con rangos limitados y la convención `[M]`, `[T]` y `[Tr]`:
 
@@ -66,7 +71,21 @@ Pads de abajo para efectos y pads de arriba para seguir lanzando clips:
 ## 5. Crossfader
 
 - **A** = percusión orgánica (pista 4). **B** = texturas de campo (pista 7) + retornos húmedos.
-- Para que quede grabado en el Arranger, crea además una **macro `XF`** que mueva el volumen de 4 y 7 en sentidos opuestos. Así el gesto queda como automatización.
+- Mejor aún, usa las **16 escenas de crossfader** (Edit + Assign A/B):
+  - **Escena 1 "Orgánico ↔ Campo"**: volumen de la pista 4 con Assign A y de la pista 7 con Assign B (invertido).
+  - **Escena 2 "Seco ↔ Rito"**: sends de voz a R1/R2 y LPF del bus de batería.
+  - Cambia de escena en vivo con **Assign A mantenido + Assign B**.
+- Prueba en ensayo si el gesto queda grabado en el Arranger (la comunidad reporta que la asignación A/B clásica no se graba).
+
+## 5b. Envelope Follower: la voz manda
+
+En **Q-Link Edit → Envelope Follower / LFO**:
+- **EF1**: fuente pista 1 (voz), punto *Pre-Inserts*. Destino: volumen de la pista 7 (texturas) con **Flip**. Cuando Kasur canta, la lluvia y las aves bajan solas.
+- **EF2**: fuente el pad del bombo de la pista 3. Destino: volumen de la pista 6 (pad) con **Flip** y rango 1.0→0.6. Así el pad respira con el pulso.
+
+## 5c. Looper: el canto en vivo se vuelve clip
+
+Looper con *Input 1,2*, **Sync ON** y 4 compases. Graba una frase de Kasur en el escenario y haz **Export to Track** en la pista 2 (chops). Así esa frase queda en la matriz y se puede relanzar en el pico.
 
 ## 6. Racks de canal sugeridos (orden Akai)
 
@@ -77,12 +96,13 @@ Pads de abajo para efectos y pads de arriba para seguir lanzando clips:
 
 ## 7. Flujo de creación (estudio → vivo)
 
-1. **Captura**: carga stems de voz en la pista 1 y córtalos en la 2. Graba las ideas en clips de **1 o 4 compases**.
+1. **Captura**: carga stems de voz en la pista 1 y córtalos en la 2. Graba las ideas en clips de **1 o 4 compases** (*Launch Configuration → Default Length = 4*). Configura **Shift + REC = Retrospective Record** para no perder una idea tocada sin grabar.
 2. **Forma**: llena las 8 filas del tema siguiendo el esquema del punto 2.
 3. **Gesto**: ensaya las macros Q1–Q8 y la botonera hasta que salgan sin mirar.
 4. **Arreglo**: graba la interpretación en el **Arranger** para tener versión fija y stems.
 5. **Exportación**: exporta stems para la mezcla en Dolby Atmos/E4L. El Force entrega estéreo; la espacialización sigue en Envelop for Live.
-6. **Plantilla**: guarda el proyecto vacío (pistas, racks, macros y colores) como **plantilla de usuario**. Cada tema nuevo empieza de ahí.
+6. **Plantilla**: guarda el proyecto vacío (pistas, racks, macros, colores y el bloque de 8 filas) con **Save as Template**. Pon *Preferences → Project Defaults → New Project Dialog = Demo/Template/Recent*. Cada tema nuevo empieza en **User Template**.
+7. **Estudiar a Akai**: desde ese mismo diálogo abre los **proyectos Demo** de fábrica. Para cada uno, anota cuántas filas tiene, cómo están coloreadas y qué hay en Q-Link Edit (Project 1–2, Crossfader, Pad Grid). Guárdalos en la SD para analizarlos aquí.
 
 ## 8. Para repetir este análisis con tu Force
 
