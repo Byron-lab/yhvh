@@ -1,0 +1,638 @@
+01 Drums and Percussion/Basic HiHat          AIR Para EQ → AIR Compressor (off) → AIR Stereo Width (off)
+01 Drums and Percussion/Distorted Drums      AIR Lo-Fi → AIR Tube Drive → AIR Distortion → AIR Compressor
+01 Drums and Percussion/Drum Room            AIR Compressor → AIR Reverb
+01 Drums and Percussion/Modern Drums         AIR Compressor → AIR Pumper → AIR Transient
+01 Drums and Percussion/Modern Kick          AIR Para EQ → AIR Compressor → AIR Transient (off)
+01 Drums and Percussion/Move In Shaker       AIR Para EQ → AIR Reverb → Autopan Sync
+01 Drums and Percussion/Natural Kit          AIR Compressor → AIR Transient → AIR Para EQ
+01 Drums and Percussion/Old Drums            SP1200 ring → AIR Lo-Fi → AIR Para EQ
+01 Drums and Percussion/Squeezed Kit         AIR Compressor → AIR Para EQ → AIR Maximizer
+01 Drums and Percussion/Tape Drums           MPC60 → AIR Tube Drive → AIR Para EQ
+01 Drums and Percussion/Trash                AIR Lo-Fi → Granulator → AIR Compressor
+01 Drums and Percussion/Vinyl Drums          MPC60 → AIR Distortion → AIR Compressor
+02 Guitar/Ac Guitar - Natural Stereo         AIR Para EQ → AIR Compressor (off) → AIR Stereo Width → AIR Multi-Chorus (off)
+02 Guitar/Ambient                            Distortion Amp → AIR Diff Delay → AIR Spring Reverb → AIR Channel Strip
+    Q1 'Amp Drive'                 
+        - Distortion Amp · p8 0.00→0.50
+    Q2 'Amp Tone'                  
+        - Distortion Amp · p4 0.50→1.00
+    Q3 'Delay Mix'                 
+        - AIR Diff Delay · p0 0.00→1.00
+    Q4 'Delay Feedback'            
+        - AIR Diff Delay · p2 0.00→1.00
+    Q5 'Delay Diffusion'           
+        - AIR Diff Delay · p4 0.00→1.00
+    Q6 'Reverb'                    
+        - AIR Spring Reverb · p5 0.00→1.00
+    Q7 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q8 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+02 Guitar/Autopan Amp                        Distortion Overdrive → Autopan → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q2 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q3 'Autopan Mix'               
+        - Autopan · p12 0.00→1.00
+    Q4 'Autopan Rate'              
+        - Autopan · p8 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/Clean Echo                         Distortion Amp → AIR Delay → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Amp · p8 0.00→0.50
+    Q2 'Amp Tone'                  
+        - Distortion Amp · p4 0.50→1.00
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→0.50
+    Q4 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/El Guitar - Clean Funk             AIR Para EQ → AIR Compressor → AIR Tube Drive → AIR Distortion
+02 Guitar/Gritty Amp                         Distortion Custom → AIR Delay → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Custom · p8 0.00→1.00
+    Q2 'Amp High'                  
+        - Distortion Custom · p6 0.00→1.00
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→0.50
+    Q4 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/Mod Amp                            Tremolo Sync → Autopan Sync → Distortion Overdrive → AIR Spring Reverb
+    Q1 'Tremolo'                   
+        - Tremolo Sync · p12 0.00→1.00
+    Q2 'Autopan '                  
+        - Autopan Sync · p12 0.00→1.00
+    Q3 'Modulation Rate'           
+        - Autopan Sync · p8 0.38→0.92
+        - Tremolo Sync · p8 0.00→1.00
+    Q5 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q6 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q7 'Amp Mix'                   
+        - Distortion Overdrive · p12 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/Overdrive Amp                      Distortion Overdrive → AIR Delay → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q2 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→0.50
+    Q4 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/Slow Chorus                        AIR Para EQ → AIR Compressor → AIR Multi-Chorus
+02 Guitar/Tremolo Amp                        Distortion Overdrive → Tremolo Sync → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q2 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q3 'Tremolo Mix'               
+        - Tremolo Sync · p12 0.00→1.00
+    Q4 'Tremolo Rate'              
+        - Tremolo Sync · p8 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+02 Guitar/Wah Amp                            AIR Fuzz-Wah → Autopan Sync → Distortion Overdrive → AIR Spring Reverb
+    Q1 'Manual Wah'                
+        - AIR Fuzz-Wah · p9 0.00→1.00
+    Q2 'AutoWah Depth'             
+        - AIR Fuzz-Wah · p17 0.50→1.00
+    Q3 'Autopan '                  
+        - Autopan Sync · p12 0.00→1.00
+    Q4 'Modulation Rate'           
+        - Autopan Sync · p8 0.38→0.92
+    Q5 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q6 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q7 'Amp Mix'                   
+        - Distortion Overdrive · p12 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+03 Bass/Big Stack                            AIR Channel Strip → AIR Tube Drive → AIR Enhancer
+03 Bass/D.I. Bass                            AIR Noise Gate → AIR Tube Drive → AIR Para EQ → AIR Compressor
+03 Bass/Modern Stack                         AIR Noise Gate → AIR Tube Drive → AIR Para EQ → AIR Compressor (off)
+04 Keyboard/Dreamy Rhodes                    AIR Enhancer → AIR Fuzz-Wah → AIR Delay
+04 Keyboard/Grand Piano                      AIR Compressor (off) → AIR Para EQ
+05 Synth/Attack Synth                        AIR Compressor → AIR Para EQ → AIR Transient
+    Q1 'Compression'               
+        - AIR Compressor · p1 0.00→1.00
+    Q2 'Attack'                    
+        - AIR Transient · p0 0.00→1.00
+    Q3 'Low'                       
+        - AIR Para EQ · p4 0.00→1.00
+    Q4 'High'                      
+        - AIR Para EQ · p17 0.00→1.00
+05 Synth/Basic Synthesizer                   AIR Multi-Chorus → AIR Stereo Width → AIR Delay → AIR Reverb
+    Q1 'Chorus'                    
+        - AIR Multi-Chorus · p7 0.00→1.00
+        - ON/OFF insert1 (AIR Multi-Chorus)
+    Q2 'Stereo Width'              
+        - AIR Stereo Width · p0 0.00→1.00
+        - ON/OFF insert2 (AIR Stereo Width)
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→1.00
+        - ON/OFF insert3 (AIR Delay)
+    Q4 'Delay Time'                
+        - AIR Delay · p0 0.00→1.00
+    Q5 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q6 'Reverb Mix'                
+        - AIR Reverb · p8 0.00→1.00
+        - ON/OFF insert4 (AIR Reverb)
+    Q7 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+    Q8 'Reverb High Cut'           
+        - AIR Reverb · p7 0.00→1.00
+05 Synth/Synth Lead                          AIR Compressor → AIR Para EQ → AIR Distortion → AIR Diff Delay
+    Q1 'Compression'               
+        - AIR Compressor · p1 0.00→1.00
+    Q2 'Low '                      
+        - AIR Para EQ · p4 0.00→1.00
+    Q3 'High'                      
+        - AIR Para EQ · p17 0.00→1.00
+    Q4 'Distortion'                
+        - AIR Distortion · p8 0.00→1.00
+    Q5 'Delay Mix'                 
+        - AIR Diff Delay · p0 0.00→1.00
+    Q6 'Delay Time'                
+        - AIR Diff Delay · p1 0.00→1.00
+    Q7 'Delay Feedback'            
+        - AIR Diff Delay · p2 0.00→1.00
+    Q8 'Delay Diffusion'           
+        - AIR Diff Delay · p4 0.00→1.00
+05 Synth/Synth Pad                           AIR Enhancer → AIR Para EQ → AIR Compressor
+05 Synth/Synth Pumper                        AIR Flanger → AIR Delay → AIR Reverb → AIR Pumper
+    Q1 'Flanger Mix'               
+        - AIR Flanger · p4 0.00→1.00
+    Q2 'Flanger Feedback'          
+        - AIR Flanger · p2 0.00→1.00
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→1.00
+    Q4 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q5 'Reverb Mix'                
+        - AIR Reverb · p8 0.00→1.00
+    Q6 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+    Q7 'Pumper Mix'                
+        - AIR Pumper · p0 0.00→1.00
+    Q8 'Pumper Rate'               
+        - AIR Pumper · p6 0.03→0.52
+05 Synth/Synthesizer                         AIR Compressor → AIR Para EQ → AIR Delay
+05 Synth/Vowels                              AIR Talk Box
+    Q1 'AA [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.35 salta
+    Q2 'AE [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.44 salta
+    Q3 'EE [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.57 salta
+    Q4 'EH [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.63 salta
+    Q5 'UH [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.85 salta
+    Q6 'OH [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.86 salta
+    Q7 'AU [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.20 salta
+    Q8 'OU [M][T]'                  [momentáneo]
+        - AIR Talk Box · p10 0.00→1.00 conmuta
+        - AIR Talk Box · p0 0.00→0.09 salta
+06 Voice/Basic Vocal                         AIR Para EQ → AIR Compressor → AIR Delay → AIR Reverb
+    Q1 'Audio 001 (Low Cut Freq)'  
+        - AIR Para EQ · p0 0.00→1.00
+    Q2 'Audio 001 (High Cut Freq)' 
+        - AIR Para EQ · p21 0.00→1.00
+    Q3 'EQ Low'                    
+        - AIR Para EQ · p4 0.00→1.00
+    Q4 'EQ High'                   
+        - AIR Para EQ · p17 0.00→1.00
+    Q5 'Compression'               
+        - AIR Compressor · p1 0.00→1.00
+    Q6 'Delay'                     
+        - AIR Delay · p9 0.00→1.00
+    Q7 'Reverb'                    
+        - AIR Reverb · p8 0.00→1.00
+    Q8 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+06 Voice/Bright Vocal                        AIR Para EQ → AIR Compressor → AIR Vocal Doubler
+06 Voice/Classic Vocal                       AIR Para EQ → AIR Compressor → AIR Vocal Doubler → AIR Ensemble
+06 Voice/Compressed Vocal                    AIR Para EQ → AIR Compressor → AIR Compressor
+06 Voice/Dance Vocal                         AIR Para EQ → AIR Compressor → AIR Ensemble → AIR Vocal Tuner
+06 Voice/Edge Vocal                          AIR Para EQ → AIR Compressor → AIR Transient
+06 Voice/Post My Lead                        AIR Vocal Tuner → AIR Para EQ → AIR Reverb
+06 Voice/Rhaps 1975 Choir                    AIR Para EQ → AIR Vocal Harmonizer → AIR Phaser → AIR Vocal Doubler
+06 Voice/RnB Week Clippng                    AIR Vocal Tuner → AIR Diode Clip → AIR Reverb → AIR Filter
+06 Voice/RnB Week Fuzz Tune                  AIR Vocal Tuner → AIR Vocal Doubler → AIR Delay → AIR Distortion
+06 Voice/RnB Week Radio Distortion           AIR Vocal Tuner → AIR Distortion → AIR Reverb → AIR Para EQ
+06 Voice/Rock Vocal                          AIR Para EQ → AIR Distortion → AIR Delay → AIR Reverb
+    Q1 'HP Frequency'              
+        - AIR Para EQ · p0 0.00→1.00
+    Q2 'LP Frequency'              
+        - AIR Para EQ · p21 0.00→1.00
+    Q3 'Honk'                      
+        - AIR Para EQ · p13 0.00→1.00
+    Q4 'AIR Distortion (Mix)'      
+        - AIR Distortion · p8 0.00→1.00
+    Q5 'Slap'                      
+        - AIR Delay · p9 0.00→1.00
+        - ON/OFF insert3 (AIR Delay)
+    Q6 'Reverb Mix'                
+        - AIR Reverb · p8 0.00→1.00
+        - ON/OFF insert4 (AIR Reverb)
+    Q7 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+    Q8 'Reverb High Cut'           
+        - AIR Reverb · p7 0.00→1.00
+06 Voice/T Dollar Double                     AIR Vocal Tuner → AIR Vocal Doubler → AIR Reverb → AIR Multi-Chorus
+06 Voice/T Dollar Lead Pitch                 AIR Vocal Tuner → AIR Vocal Doubler → AIR Reverb → AIR Pitch Shifter
+06 Voice/T Dollar Lead Tune                  AIR Vocal Tuner → AIR Vocal Doubler → AIR Delay → AIR Reverb
+06 Voice/T Dollar Lead                       AIR Vocal Tuner → AIR Vocal Doubler → AIR Delay
+06 Voice/T Dollar Radio EQ                   AIR Vocal Tuner → AIR Vocal Doubler → AIR Delay → AIR Para EQ
+06 Voice/Vocal Effects                       AIR Multi-Chorus → AIR Stereo Width → AIR Delay → AIR Reverb
+    Q1 'Chorus'                    
+        - AIR Multi-Chorus · p7 0.00→1.00
+        - ON/OFF insert1 (AIR Multi-Chorus)
+    Q2 'Stereo Width'              
+        - AIR Stereo Width · p0 0.00→1.00
+        - ON/OFF insert2 (AIR Stereo Width)
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→1.00
+        - ON/OFF insert3 (AIR Delay)
+    Q4 'Delay Time'                
+        - AIR Delay · p0 0.00→1.00
+    Q5 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q6 'Reverb Mix'                
+        - AIR Reverb · p8 0.00→1.00
+        - ON/OFF insert4 (AIR Reverb)
+    Q7 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+    Q8 'Reverb High Cut'           
+        - AIR Reverb · p7 0.00→1.00
+07 Performance/Crossover Phaser Break        AIR Phaser → AIR Kill EQ → AIR Delay
+07 Performance/Crossover Phasor Delay        AIR Phaser → AIR Kill EQ → AIR Delay
+    Q1 'Low Kill [T]'              
+        - AIR Kill EQ · p0 0.00→1.00 conmuta
+    Q2 'Mid Kill [T]'              
+        - AIR Kill EQ · p1 0.00→1.00 conmuta
+    Q3 'High Kill [T]'             
+        - AIR Kill EQ · p2 0.00→1.00 conmuta
+    Q5 'Phasor Enable [T]'         
+        - ON/OFF insert1 (AIR Phaser) conmuta
+    Q6 'Delay Enable [T]'          
+        - ON/OFF insert3 (AIR Delay) conmuta
+    Q7 'Delay Mix'                 
+        - AIR Delay · p9 0.00→1.00
+    Q8 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+07 Performance/DJ Comb                       AIR Kill EQ → AIR Filter → AIR Filter → XYFX
+    Q1 'Low EQ'                    
+        - AIR Kill EQ · p3 0.00→0.50
+    Q2 'Mid EQ'                    
+        - AIR Kill EQ · p5 0.00→0.50
+    Q3 'High EQ'                   
+        - AIR Kill EQ · p7 0.00→0.50
+    Q5 'Filter [M]'                 [momentáneo]
+        - AIR Filter · p4 0.16→1.00  [solo con la perilla entre 0.00 y 0.50]
+        - ON/OFF insert3 (AIR Filter)
+        - AIR Filter · p4 0.00→0.62  [solo con la perilla entre 0.50 y 1.00]
+        - ON/OFF insert2 (AIR Filter)
+    Q6 'Filter Resonance'          
+        - AIR Filter · p5 0.00→1.00
+        - AIR Filter · p5 0.00→1.00
+    Q7 'Comb On [T]'               
+        - XYFX · p0 0.00→1.00 conmuta
+    Q8 'Comb Pitch'                
+        - XYFX · p4 0.00→1.00
+        - XYFX · p5 0.69→0.69
+07 Performance/DJ Master Channel             AIR Filter → AIR Reverb → AIR Kill EQ
+    Q1 'Low Kill [T]'              
+        - AIR Kill EQ · p0 0.00→1.00 conmuta
+    Q2 'Mid Kill [T]'              
+        - AIR Kill EQ · p1 0.00→1.00 conmuta
+    Q3 'High Kill [T]'             
+        - AIR Kill EQ · p2 0.00→1.00 conmuta
+    Q5 'Lpf Cutoff'                
+        - AIR Filter · p4 0.00→1.00
+    Q6 'Lpf Resonance'             
+        - AIR Filter · p5 0.00→1.00
+    Q7 'Reverb Mix'                
+        - AIR Reverb · p8 0.00→1.00
+    Q8 'Reverb Time'               
+        - AIR Reverb · p4 0.00→1.00
+07 Performance/Filter Gate                   AIR Pitch Shifter → AIR Filter Gate → AIR Delay
+07 Performance/Flanged Filter                LP Filter Sync → AIR Flanger → AIR Diff Delay
+07 Performance/Groovemaker Pad               AIR Filter Gate → AIR Stereo Width → AIR Delay
+07 Performance/Infinity                      AIR Reverb (off) → AIR Filter (off)
+    Q1 'Infinity'                  
+        - AIR Reverb · p4 0.00→1.00
+        - ON/OFF insert1 (AIR Reverb)
+        - AIR Filter · p4 0.00→0.40
+        - ON/OFF insert2 (AIR Filter)
+07 Performance/Its Alive                     AIR Lo-Fi → AIR Delay → AIR Stutter
+07 Performance/Mouth Percussion              AIR Talk Box → AIR Kill EQ → AIR Delay
+07 Performance/Moving LoFi                   AIR Lo-Fi → AIR Filter Gate
+07 Performance/Repeat Stop Delay             XYFX → XYFX → AIR Diff Delay (off)
+    Q1 'Beat Repeat 4th [M][T]'     [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.43→0.43
+        - XYFX · p5 0.90→0.90
+    Q2 'Beat Repeat 8th [M][T]'     [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.56→0.56
+        - XYFX · p5 0.90→0.90
+    Q3 'Beat Repeat 16th [M][T]'    [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.69→0.69
+        - XYFX · p5 0.90→0.90
+    Q4 'Beat Repeat 32nd [M][T]'    [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.80→0.80
+        - XYFX · p5 0.90→0.90
+    Q5 'Turntable Fast [M][T]'      [momentáneo]
+        - XYFX · p4 0.57→0.57
+        - XYFX · p0 0.00→1.00 conmuta
+    Q6 'Turntable Slow [M][T]'      [momentáneo]
+        - XYFX · p4 0.22→0.22
+        - XYFX · p0 0.00→1.00 conmuta
+    Q7 'Delay 8th [M]'              [momentáneo]
+        - AIR Diff Delay · p1 0.00→0.41 salta
+        - ON/OFF insert3 (AIR Diff Delay) conmuta
+    Q8 'Delay 16th [M]'             [momentáneo]
+        - AIR Diff Delay · p1 0.00→0.28 salta
+        - ON/OFF insert3 (AIR Diff Delay) conmuta
+07 Performance/Repeat Stop Washout           XYFX → XYFX → AIR Filter (off) → AIR Reverb
+    Q1 'Beat Repeat 4th [M][T]'     [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.43→0.43 conmuta
+        - XYFX · p5 0.90→0.90 conmuta
+    Q2 'Beat Repeat 8th [M][T]'     [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.56→0.56 conmuta
+        - XYFX · p5 0.90→0.90 conmuta
+    Q3 'Beat Repeat 16th [M][T]'    [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.69→0.69 conmuta
+        - XYFX · p5 0.90→0.90 conmuta
+    Q4 'Beat Repeat 32nd [M][T]'    [momentáneo]
+        - XYFX · p0 0.00→1.00 conmuta
+        - XYFX · p4 0.80→0.80 conmuta
+        - XYFX · p5 0.90→0.90 conmuta
+    Q5 'Turntable Fast [M][T]'      [momentáneo]
+        - XYFX · p4 0.57→0.57 conmuta
+        - XYFX · p0 0.00→1.00 conmuta
+    Q6 'Turntable Slow [M][T]'      [momentáneo]
+        - XYFX · p4 0.22→0.22 conmuta
+        - XYFX · p0 0.00→1.00 conmuta
+    Q7 'Wash Out [M]'               [momentáneo]
+        - AIR Filter · p4 0.00→1.00
+        - ON/OFF insert3 (AIR Filter) conmuta
+        - AIR Filter · p3 0.00→0.42
+        - AIR Reverb · p8 0.00→1.00
+        - AIR Reverb · p4 0.00→1.00
+    Q8 'Wash Out'                  
+        - AIR Filter · p4 0.00→1.00
+        - ON/OFF insert3 (AIR Filter) conmuta
+        - AIR Filter · p3 0.00→0.42
+        - AIR Reverb · p8 0.00→1.00
+        - AIR Reverb · p4 0.00→1.00
+07 Performance/Space Delay                   LP Filter Sync → AIR Diff Delay
+07 Performance/Sweeper                       HP Filter Sweep → AIR Freq Shift → AIR Filter Gate → AIR Delay
+08 LoFi/Lo-Fi Basic                          AIR Para EQ → AIR Lo-Fi → AIR Compressor → AIR Maximizer
+    Q1 'Dull'                      
+        - AIR Para EQ · p17 0.50→0.00
+        - AIR Para EQ · p13 0.50→0.00
+    Q2 'Crush'                     
+        - AIR Lo-Fi · p15 0.00→0.50
+    Q3 'Compress'                  
+        - AIR Compressor · p6 0.00→1.00
+    Q4 'Limit'                     
+        - AIR Maximizer · p0 1.00→0.61
+08 LoFi/Lo-Fi Madness                        AIR Para EQ → AIR Lo-Fi → AIR Compressor → AIR Maximizer
+    Q1 'Dull'                      
+        - AIR Para EQ · p17 0.50→0.00
+        - AIR Para EQ · p13 0.50→0.00
+    Q2 'Preset 1 [Tr]'             
+        - AIR Lo-Fi · p0 0.99→1.00 salta
+        - AIR Lo-Fi · p4 0.98→1.00 salta
+        - AIR Lo-Fi · p15 0.48→0.50 salta
+        - AIR Lo-Fi · p1 0.00→0.01 salta
+        - AIR Lo-Fi · p2 0.00→0.01 salta
+        - AIR Lo-Fi · p3 0.00→0.01 salta
+        - AIR Lo-Fi · p6 0.65→0.66 salta
+        - AIR Lo-Fi · p7 0.65→0.66 salta
+        - AIR Lo-Fi · p10 0.83→0.83 salta
+        - AIR Lo-Fi · p9 0.99→1.00 salta
+        - AIR Lo-Fi · p8 0.00→0.01 salta
+        - AIR Lo-Fi · p11 0.50→0.51 salta
+        - AIR Lo-Fi · p12 0.84→0.85 salta
+        - AIR Lo-Fi · p13 0.52→0.53 salta
+        - AIR Lo-Fi · p14 0.00→0.01 salta
+    Q3 'Preset 2 [Tr]'             
+        - AIR Lo-Fi · p0 0.68→0.69 salta
+        - AIR Lo-Fi · p4 0.65→0.66 salta
+        - AIR Lo-Fi · p15 0.50→0.51 salta
+        - AIR Lo-Fi · p1 0.00→0.01 salta
+        - AIR Lo-Fi · p2 0.00→0.01 salta
+        - AIR Lo-Fi · p3 0.50→0.51 salta
+        - AIR Lo-Fi · p6 0.25→0.26 salta
+        - AIR Lo-Fi · p7 0.25→0.26 salta
+        - AIR Lo-Fi · p5 0.99→1.00 salta
+        - AIR Lo-Fi · p10 0.00→0.01 salta
+        - AIR Lo-Fi · p9 0.49→0.50 salta
+        - AIR Lo-Fi · p8 0.00→0.01 salta
+        - AIR Lo-Fi · p11 0.50→0.51 salta
+        - AIR Lo-Fi · p12 0.35→0.36 salta
+        - AIR Lo-Fi · p13 0.36→0.37 salta
+        - AIR Lo-Fi · p14 0.50→0.51 salta
+    Q4 'Preset 3 [Tr]'             
+        - AIR Lo-Fi · p0 0.32→0.33 salta
+        - AIR Lo-Fi · p4 0.16→0.17 salta
+        - AIR Lo-Fi · p15 0.50→0.51 salta
+        - AIR Lo-Fi · p1 0.98→0.99 salta
+        - AIR Lo-Fi · p2 0.69→0.70 salta
+        - AIR Lo-Fi · p3 0.98→1.00 salta
+        - AIR Lo-Fi · p6 0.22→0.23 salta
+        - AIR Lo-Fi · p7 0.82→0.83 salta
+        - AIR Lo-Fi · p10 0.00→0.01 salta
+        - AIR Lo-Fi · p9 0.49→0.50 salta
+        - AIR Lo-Fi · p8 0.00→0.01 salta
+        - AIR Lo-Fi · p11 0.50→0.51 salta
+        - AIR Lo-Fi · p12 0.36→0.37 salta
+        - AIR Lo-Fi · p13 0.36→0.37 salta
+        - AIR Lo-Fi · p14 0.50→0.51 salta
+    Q5 'Preset 4 [Tr]'             
+        - AIR Lo-Fi · p0 0.68→0.69 salta
+        - AIR Lo-Fi · p4 0.45→0.46 salta
+        - AIR Lo-Fi · p15 0.99→1.00 salta
+        - AIR Lo-Fi · p1 0.00→0.01 salta
+        - AIR Lo-Fi · p2 0.13→0.14 salta
+        - AIR Lo-Fi · p3 0.29→0.30 salta
+        - AIR Lo-Fi · p6 0.50→0.51 salta
+        - AIR Lo-Fi · p7 0.75→0.76 salta
+        - AIR Lo-Fi · p10 0.00→0.01 salta
+        - AIR Lo-Fi · p9 0.49→0.50 salta
+        - AIR Lo-Fi · p8 0.00→0.01 salta
+        - AIR Lo-Fi · p11 0.50→0.51 salta
+        - AIR Lo-Fi · p12 0.36→0.37 salta
+        - AIR Lo-Fi · p13 0.36→0.37 salta
+        - AIR Lo-Fi · p14 0.50→0.51 salta
+    Q6 'Preset Off [Tr]'           
+        - AIR Lo-Fi · p15 0.00→0.00 salta
+    Q7 'Compression'               
+        - AIR Compressor · p6 0.00→1.00
+    Q8 'Limit'                     
+        - AIR Maximizer · p0 1.00→0.61
+08 LoFi/Lo-Fi                                AIR Lo-Fi → AIR Diff Delay → AIR Kill EQ (off)
+08 LoFi/LoFi Delay                           AIR Lo-Fi → AIR Filter Gate → AIR Delay
+08 LoFi/Reamp                                Distortion Overdrive → AIR Delay → AIR Channel Strip → AIR Spring Reverb
+    Q1 'Amp Drive'                 
+        - Distortion Overdrive · p8 0.00→1.00
+    Q2 'Amp Tone'                  
+        - Distortion Overdrive · p4 0.00→1.00
+    Q3 'Delay Mix'                 
+        - AIR Delay · p9 0.00→0.50
+    Q4 'Delay Feedback'            
+        - AIR Delay · p3 0.00→1.00
+    Q5 'EQ Low'                    
+        - AIR Channel Strip · p2 0.00→1.00
+    Q6 'EQ High'                   
+        - AIR Channel Strip · p7 0.00→1.00
+    Q7 'Compression'               
+        - AIR Channel Strip · p14 0.00→1.00
+    Q8 'Spring Reverb'             
+        - AIR Spring Reverb · p5 0.00→0.50
+08 LoFi/Retro LoFi                           AIR Lo-Fi → AIR Delay → AIR Reverb
+08 LoFi/Sweepy LoFi                          AIR Lo-Fi → HP Filter Sync → AIR Kill EQ → AIR Compressor
+08 LoFi/Telephone and Talkbox                AIR Para EQ → AIR Lo-Fi → AIR Freq Shift → AIR Talk Box (off)
+    Q1 'Telephone On [T]'          
+        - ON/OFF insert1 (AIR Para EQ) conmuta
+    Q2 'Telephone Width'           
+        - AIR Para EQ · p21 1.00→0.65
+        - AIR Para EQ · p0 0.47→0.77
+    Q3 'Lofi On [T]'               
+        - ON/OFF insert2 (AIR Lo-Fi) conmuta
+    Q4 'Stereo Mix'                
+        - AIR Freq Shift · p3 0.00→1.00
+    Q5 'Talkbox On [T]'            
+        - ON/OFF insert4 (AIR Talk Box) conmuta
+    Q6 'Talkbox Vowell'            
+        - AIR Talk Box · p0 0.00→1.00
+    Q7 'Talkbox Formant'           
+        - AIR Talk Box · p1 0.00→1.00
+08 LoFi/Vintage LoFi                         AIR Lo-Fi
+09 FXReturn/Delay - Dub Delay                AIR Delay → Delay Tape Sync → AIR Compressor
+09 FXReturn/Delay - Eigth Delay              AIR Delay → AIR Reverb → AIR Compressor
+09 FXReturn/Delay - Follow Me                AIR Delay → AIR Compressor
+09 FXReturn/Delay - Mild Eights              AIR Reverb → AIR Diff Delay → AIR Compressor
+09 FXReturn/Mix - Vocal RevDel               AIR Reverb → AIR Delay → AIR Enhancer → AIR Compressor
+09 FXReturn/Reverb - Basic Large             Autopan Sync → AIR Reverb → AIR Compressor
+10 Mastering/Basic Channel Strip             AIR Para EQ → AIR Compressor → AIR Tube Drive → AIR Maximizer
+    Q1 'Low Gain'                  
+        - AIR Para EQ · p4 0.00→1.00
+    Q2 'AIR Para EQ (Low Mid Gain)'
+        - AIR Para EQ · p9 0.00→1.00
+    Q3 'AIR Para EQ (Low Mid Freq)'
+        - AIR Para EQ · p13 0.00→1.00
+        - AIR Para EQ · p8 0.00→1.00
+    Q4 'AIR Para EQ (High Gain)'   
+        - AIR Para EQ · p17 0.00→1.00
+    Q5 'Comp Threshold'            
+        - AIR Compressor · p0 0.00→1.00
+    Q6 'Comp Gain'                 
+        - AIR Compressor · p5 0.00→1.00
+    Q7 'Tube Drive'                
+        - AIR Tube Drive · p0 0.00→1.00
+    Q8 'Limiting'                  
+        - AIR Maximizer · p0 1.00→0.00
+10 Mastering/Channel Smash                   AIR Para EQ → AIR Compressor → AIR Tube Drive → AIR Maximizer
+    Q1 'Low Gain'                  
+        - AIR Para EQ · p4 0.00→1.00
+    Q2 'AIR Para EQ (Low Mid Gain)'
+        - AIR Para EQ · p9 0.00→1.00
+    Q3 'AIR Para EQ (Low Mid Freq)'
+        - AIR Para EQ · p13 0.00→1.00
+        - AIR Para EQ · p8 0.00→1.00
+    Q4 'AIR Para EQ (High Gain)'   
+        - AIR Para EQ · p17 0.00→1.00
+    Q5 'Comp Threshold'            
+        - AIR Compressor · p0 0.00→1.00
+    Q6 'Comp Gain'                 
+        - AIR Compressor · p5 0.00→1.00
+    Q7 'Tube Drive'                
+        - AIR Tube Drive · p0 0.00→1.00
+    Q8 'Limiting'                  
+        - AIR Maximizer · p0 1.00→0.00
+10 Mastering/Enhance                         AIR Enhancer → AIR Para EQ → AIR Compressor → Decimator
+    Q1 'Enhance High'              
+        - AIR Enhancer · p0 0.00→1.00
+    Q2 'Enhance High'              
+        - AIR Enhancer · p2 0.00→1.00
+    Q3 'Crush'                     
+        - Decimator · p12 0.00→1.00
+    Q4 'Compression'               
+        - AIR Compressor · p1 0.00→1.00
+    Q5 'Low'                       
+        - AIR Para EQ · p4 0.00→1.00
+    Q6 'Low Mid'                   
+        - AIR Para EQ · p9 0.00→1.00
+    Q7 'High Mid'                  
+        - AIR Para EQ · p13 0.00→1.00
+    Q8 'High'                      
+        - AIR Para EQ · p17 0.00→1.00
+10 Mastering/Master Buss HipHop              AIR Para EQ → AIR Compressor → AIR Transient → AIR Maximizer
+10 Mastering/Master Buss Pop                 AIR Para EQ → AIR Compressor → AIR Maximizer
+10 Mastering/Punchy Dance Master             AIR Para EQ → AIR Compressor → AIR Maximizer
+11 Sampling/Add Width to Mono                AIR Stereo Width → AIR Ensemble
+11 Sampling/MPC3000                          MPC3000 → AIR Phaser
+11 Sampling/MPC60                            MPC60 → AIR Lo-Fi
+11 Sampling/Radio                            AIR Para EQ → AIR Lo-Fi
+11 Sampling/SP1200 ring                      SP1200 ring → AIR Lo-Fi
+11 Sampling/SP1200                           SP1200 → AIR Lo-Fi

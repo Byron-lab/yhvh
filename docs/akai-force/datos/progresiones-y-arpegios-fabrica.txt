@@ -1,0 +1,132 @@
+== PROGRESIONES
+Ballad 01            tónica=C   escala=Major            n=16  C G/B Amin7 Amin7/G Fadd9 F/G C Gadd9 C/F Amin11 D7sus2 Gadd9 C/F Amin11 A#maj9 Gsus4
+Ballad 03            tónica=C   escala=Major            n=16  Cadd9 Emin7/B Fadd9/A Fadd9 Emin7 Amin7 Dmin9 G9sus4 Cadd9 Emin7 Amin7 Dmin7 Bmin7b5 E7 Amin7 G9sus4
+Ballad 05            tónica=C   escala=Major            n=16  Cadd9/G Dm7/G G6 Gdim7 Dm7/G Cdim7/G Cadd9/G G7/F Emin7b5 A7b9 Dmin7 F/C G G7 Cmaj9 Fmaj9/G
+Ballad 08            tónica=C   escala=Major            n=16  C A# F/A A# C Dmin7 C F A#add9 F/A Gmin7 Fadd9 Cmin7 A#/D D# C
+Ballad 09            tónica=C   escala=Natural Minor    n=16  Cmin Gmin/A# Fmin Gsus4 Fmin Cmin/D# Gsus4 Gaug Fmin9 Fmin7/G# Csus4 Cm/A# Fmin7 Fmin/G# D# G
+Classic Major        tónica=C   escala=Major            n= 8  C F G Em Am Dm B Bdim
+Classic Minor        tónica=C   escala=Natural Minor    n= 8  Cm Fm Gm D# G# C#m B G
+Dance 04             tónica=C   escala=Natural Minor    n=16  Cmin G# A# Gmin Cmin G# A# Gmin7 Cmin G# A# Gmin7 G#maj7 Fmin7 Gmin7 Bdim7
+Dance 05             tónica=C   escala=Natural Minor    n=16  Cmin Gsus4 G# G# G# A#sus2 Cmin Cmin G# Cmin7/G Cmin Cmin G# Gmin7 G#/A# G#/A#
+Dance 09             tónica=C   escala=Major            n=16  C E C G F E Fsus2 C/G Amin E Fsus2 G C E Gsus4/D G
+Dance 10             tónica=C   escala=Major            n=16  C Csus2 Cadd11/F G7sus4/F Amin7 Amin7ad Fmaj7su G7sus4/F C/E F Amin7 G C/E F Amin7 Gsus4
+Dance 11             tónica=C   escala=Natural Minor    n=16  Cmin D# A# G# Cmin7 D#maj7 Fmin7 G#sus2 Cmin D# A# Fmin Cmin D# Fmin G#add9
+Dance 12             tónica=C   escala=Natural Minor    n=16  Cmin Cmin7 Cmin Cmin7 G#/C Cmin G#/C A#add9/C A# A#sus2 Cmin D#/G G# D#/G G# A#
+Dance 14             tónica=C   escala=Major            n=16  F Amin G C F Amin7 G C/E F Amin G C Dmin Emin F G
+Dance 18             tónica=C   escala=Natural Minor    n=16  Cmin D# Fmin D#/G G# D#/G Fmin A# Fmin D#/G G# A# Cmin D# A# Cmin
+Dance 19             tónica=C   escala=Natural Minor    n=16  Cmin C Cmin Gmin/A# Cmin Gmin/A# F G#9 D# A# Fmin G# D# A# F G#
+Godly                tónica=E   escala=Pentatonic Minor n=16  Em Em7/D B/F# B7/D# C G Em Am7 D7 D7/F# A7 A7/C# F# F#7/F F#/E F#/Eb
+Gospel 02            tónica=C   escala=Major            n=16  C Dmin7 C/E Fmaj9 G9sus4 Amin7 C/E Fadd9 C Dmin9 C/E Fadd9 F#min7b5 C/G F/G G9sus4
+Gospel 06            tónica=C   escala=Major            n=16  C/G G7/F C/E C#dim7 Dmin7 C/E F Dm7b5/G C7 F79 E79 A79 D13 G79 C7 F/G
+Gospel 07            tónica=C   escala=Major            n=16  Dmin7 G7/F Cadd9/E Amin7 Dmin7 F/G Cmaj7 F9/C Gmin7 C13 Fmaj7 A#13 Cadd9/G F/G F/C Cadd9
+Guitar Acoustic 1    tónica=C   escala=Major            n=16  C Cadd9 Cadd9 D Dsus2 Dsus4 G Gadd11 G Am Am7 Asus2 Em Em7 Em9 F
+Guitar Acoustic 2    tónica=A   escala=Natural Minor    n= 8  Am7 Am Am/G C/G D/F# D7/F# F E
+Guitar Pop 1         tónica=C   escala=Major            n= 8  C G/B Am Fmaj7 G F F2 G7
+Guitar Pop 2         tónica=F   escala=Major            n= 8  Fmaj7 A#maj7 Fadd9 Dm Am Dm G Cmaj7
+House 1              tónica=C   escala=Major            n= 8  Cmaj7/G F Cmin9/G Gmin7/F Cmin G#maj7/D# Dmin9/C G6
+House 2              tónica=C   escala=Major            n= 8  C9sus4 Fmaj9/A C9sus4 Cm9sus4 Gmaj9 A#sus4 Dmin7 C7sus4
+House 3              tónica=E   escala=Pentatonic Minor n= 8  Emaj9 C#min9 Emin9 Am11/D Emin9 A13 Cmin9 F9
+House 4              tónica=F   escala=Major            n= 8  Fmin7 G#maj7 Cmin7/G F7sus4 F D#maj9 Fmin9 G#min9
+Jazz 05              tónica=C   escala=Natural Minor    n=16  Fmin9 A#13 D#maj9 G#maj9 Dmin7b5 G7b9b13 Cmin9 Cmin7 Dmin7b5 G7b9b13 Cmin9 A#add9/C Fmin9 A#13 D#maj9 D#maj9
+Jazz 08              tónica=C   escala=Natural Minor    n=16  Cmin7 Cmin6 Fmin7 A#9 Cmin7 Cmin6 Fmin7 Gaug13 Fmin7 A#7 D#maj9 Amin7b5 G#7 G Cmin69 G
+Jazz 11              tónica=C   escala=Major            n=16  Cmaj9 Fmaj7/B E7b9b13 Em7/A C/G D/F# Fmin7 A#7 Cmaj9 A13 Dmin9 G13 Emin7 A9 Dmin7 G9b13
+Keys Jazz 1          tónica=A#  escala=Chromatic        n=16  A#maj7 D#7 Dm7 C#7 A#6 Cm7 F7 A#maj7 A#maj7 Amaj7 F#m A# A# Ef7 Dm7 Fmaj7
+Keys Jazz 2          tónica=C   escala=Chromatic        n=16  Cm6 D7 G7b5 Cm7 F#13 D#m13 Gmadd9 D11 Gm7 Am7 F#maj7 A#maj7 G#maj7 F#maj7 Emaj7 D#maj7
+Keys Jazz 3          tónica=C   escala=Chromatic        n= 8  Cm6 A7#9 D7 G7 Gm7 C7f13 F6 BfM7
+Keys Jazz 4          tónica=A#  escala=Chromatic        n= 8  A#maj7 Am7 D7 Gadd9 F#m7 B7 E D#maj7
+Keys Jazz 5          tónica=F   escala=Chromatic        n= 8  D# E/F# C/D C#/D# A#/C B/C# A#add9 Amaj9
+Piano Pop 1          tónica=C   escala=Major            n=16  C CM7/B Am7 Fmaj7 Am7 Em Gadd9 Am E7sus4 C Dm/F Am/C Em G G7 G13
+Piano Pop 2          tónica=C   escala=Major            n= 8  C G Am7 F G Am7 Fmaj7 G
+Piano Pop 3          tónica=D   escala=Natural Minor    n= 8  Dm A7 Dm Am/C A# F/A Gm7 F
+Piano Pop 4          tónica=C   escala=Major            n= 8  G F Am G Em F Em Am
+Pop 02               tónica=C   escala=Major            n=16  Dmin G C F Dmin G Amin F C G/B Amin7 F C G/D F G
+Pop 05               tónica=C   escala=Major            n=16  C Amin7 A#add9 Gmin7 C Amin7 Fmaj9 G7/F Emin7 Amin7 Dmin7 F/G Emin7 Amin7 F F/G
+Pop 06               tónica=C   escala=Major            n=16  G Amin7 F C G Amin7 F C/E Dmin7 A# F/A C Gsus4 G Fsus4 F
+Pop 12               tónica=C   escala=Major            n=16  C G/B F/A Dmin7 G C Dmin7 F/G F Gmin7/F Gmin7/F F C Gsus4 G#maj9 C
+Pop 17               tónica=C   escala=Major            n=16  C G G7 C F C G7 C F F/E Dmin7 F/C G/B C C7 G7
+Pop 18               tónica=C   escala=Major            n=16  C C/E Dmin G C C/E Dmin7 F/G F E7 Amin Amin7/G F Dmin7 Gsus4 G
+Pop 22               tónica=C   escala=Major            n=16  F6 G6 C C7 F6 G6 C C7 F6 E7 Amin G F F6 G6 C6
+Pop 28               tónica=C   escala=Natural Minor    n=16  C#maj7 Cmin7 G# A# Cmin7 Fmin7 Gmin7 G#maj7 G# D#/G A# Cmin7 D#/G Fmin7 Gmin7 Cmin7
+So Simple            tónica=C   escala=Major            n=16  C Dm Em F G Am Bm F/A C Dm Em F G Am Bm Dm
+The Canon            tónica=C   escala=Major            n= 8  C G/B Am7 Em F C/E D G
+== ARPEGIOS
+000-Chord-Chill Out 01               notas= 65 compases=4 intervalos=[0, 5, 7, 8, 12, 17, 19, 20, 24] vel=24-86
+001-Chord-Chill Out 02               notas= 30 compases=4 intervalos=[0, 24, 26, 27, 31, 38, 43] vel=8-76
+002-Chord-Chill Out 03               notas= 52 compases=4 intervalos=[0, 12, 24, 26, 27, 29, 31, 36, 38, 39, 41, 43] vel=36-81
+003-Chord-Dance 01                   notas= 87 compases=4 intervalos=[0, 2, 3, 5, 7, 9, 10, 12, 14, 17] vel=78-119
+004-Chord-Dance 02                   notas= 16 compases=1 intervalos=[0, 12, 14, 15, 22] vel=62-106
+005-Chord-Dance 03                   notas=100 compases=4 intervalos=[0, 7, 12, 14, 15, 17] vel=79-118
+006-Chord-Dance 04                   notas= 80 compases=4 intervalos=[0, 10, 15, 19] vel=86-122
+007-Chord-Dance 05                   notas= 94 compases=4 intervalos=[0, 12, 15, 19, 22] vel=40-114
+008-Chord-Dance 06                   notas= 84 compases=4 intervalos=[0, 7, 16, 28] vel=83-120
+009-Chord-Dance 07                   notas= 32 compases=4 intervalos=[0, 3, 5, 8, 12, 15, 17, 20] vel=89-114
+010-Chord-Dance 08                   notas= 20 compases=1 intervalos=[0, 12, 16, 19, 28, 31] vel=74-101
+011-Chord-Dance 09                   notas= 80 compases=4 intervalos=[0, 12, 24, 26, 27, 29] vel=66-111
+012-Chord-Dance 10                   notas= 88 compases=4 intervalos=[0, 12, 15, 27] vel=49-79
+013-Chord-Dance 11                   notas= 12 compases=1 intervalos=[0, 7] vel=54-77
+014-Chord-Dance 12                   notas= 72 compases=4 intervalos=[0, 5, 7, 8, 10] vel=53-125
+015-Chord-Dance 13                   notas= 16 compases=1 intervalos=[0, 12, 24] vel=10-116
+016-Chord-Dance 14                   notas= 24 compases=4 intervalos=[0, 2, 3, 15, 17, 19] vel=88-110
+017-Chord-Dance 15                   notas= 20 compases=1 intervalos=[0, 12, 16, 28] vel=69-107
+018-Chord-Dance 16                   notas= 18 compases=1 intervalos=[0, 12, 26, 27, 29, 31, 34, 36] vel=79-124
+019-Chord-Dance 17                   notas= 60 compases=4 intervalos=[0, 12, 24, 26, 27, 29, 31] vel=52-108
+020-Chord-Dance 18                   notas= 32 compases=4 intervalos=[0, 3, 5, 8, 12, 15, 17, 20] vel=89-122
+021-Chord-Dance 19                   notas= 30 compases=4 intervalos=[0, 5, 7, 8, 10] vel=95-120
+022-Chord-Fast Pop 01                notas=108 compases=4 intervalos=[0, 12, 36, 38, 40, 41, 43] vel=49-119
+023-Chord-Fast Pop 02                notas= 34 compases=4 intervalos=[0, 12, 31, 33, 35, 36, 38, 40, 41, 43] vel=33-111
+024-Chord-Fast Pop 03                notas= 67 compases=4 intervalos=[0, 12, 19, 24, 26, 27, 29] vel=30-106
+025-Chord-Old School RnB 01          notas= 20 compases=4 intervalos=[0, 8, 12, 14, 15, 19, 20, 22] vel=61-113
+026-Chord-Old School RnB 02          notas= 36 compases=4 intervalos=[0, 7, 9, 10, 12, 15] vel=19-96
+027-Chord-Old School RnB 03          notas= 59 compases=4 intervalos=[0, 2, 4, 12, 14, 16, 17, 19] vel=33-106
+028-Chord-Old School RnB 04          notas= 18 compases=2 intervalos=[0, 5, 7, 10, 12, 17, 19, 22, 24, 29] vel=43-83
+029-Chord-Rhythm 01                  notas= 78 compases=4 intervalos=[0, 12, 31, 36, 38, 39, 41] vel=45-107
+030-Chord-Rhythm 02                  notas= 17 compases=1 intervalos=[0, 12, 14, 19] vel=53-114
+031-Chord-Rhythm 03                  notas= 60 compases=4 intervalos=[0, 12, 31, 36, 38, 39, 41] vel=56-107
+032-Chord-Rhythm 04                  notas= 84 compases=4 intervalos=[0, 12, 24, 26, 27, 29, 31] vel=51-116
+033-Chord-Rhythm 05                  notas= 70 compases=4 intervalos=[0, 7, 10, 12, 14, 15] vel=47-127
+034-Chord-Rhythm 06                  notas= 67 compases=4 intervalos=[0, 12, 14, 15, 19] vel=51-101
+035-Chord-Soul Ballad 01             notas= 20 compases=4 intervalos=[0, 7, 9, 10, 12, 14, 15, 17, 19, 21] vel=77-112
+036-Chord-Soul Ballad 02             notas= 38 compases=4 intervalos=[0, 7, 11, 12, 14, 16, 19, 23, 26] vel=59-114
+037-Chord-Soul Ballad 03             notas= 15 compases=4 intervalos=[0, 1, 3, 5, 6, 8, 10, 12] vel=87-109
+038-Melodic-Lead Dubstep 01          notas= 38 compases=4 intervalos=[0, 3, 5, 7, 10, 12, 19, 24] vel=78-115
+039-Melodic-Lead Dubstep 02          notas=  7 compases=1 intervalos=[0, 14, 27] vel=114-119
+040-Melodic-Lead Dubstep 03          notas= 25 compases=4 intervalos=[0, 2, 3, 12, 15, 19, 26, 27] vel=95-120
+041-Melodic-Lead Dubstep 04          notas= 14 compases=4 intervalos=[0, 7, 15, 19, 26] vel=101-116
+042-Melodic-Lead Dubstep 05          notas= 32 compases=4 intervalos=[0, 3, 5, 7, 12, 15, 17, 19, 24] vel=122-127
+043-Melodic-Lead Dubstep 06          notas= 25 compases=4 intervalos=[0, 3, 7, 10, 12] vel=61-120
+044-Melodic-Lead Hip Hop 01          notas= 80 compases=4 intervalos=[0, 2, 3, 7, 10] vel=86-127
+045-Melodic-Lead Hip Hop 02          notas= 64 compases=5 intervalos=[0, 3, 5] vel=63-127
+046-Melodic-Lead Hip Hop 03          notas= 32 compases=4 intervalos=[0, 3, 5, 7, 8] vel=92-122
+047-Melodic-Lead Hip Hop 04          notas= 12 compases=1 intervalos=[0, 12, 24] vel=70-108
+048-Melodic-Lead Hip Hop 05          notas= 96 compases=4 intervalos=[0, 4, 5, 9] vel=104-104
+049-Melodic-Lead Hip Hop 06          notas= 49 compases=5 intervalos=[0, 2] vel=95-116
+050-Melodic-Techno 01                notas= 16 compases=1 intervalos=[0, 2, 12, 14, 19, 21, 24, 26, 33] vel=62-105
+051-Melodic-Techno 02                notas= 16 compases=1 intervalos=[0, 2, 7, 9, 12, 14, 16] vel=80-105
+052-Melodic-Plucked Muted 01         notas= 16 compases=1 intervalos=[0, 3, 5] vel=63-112
+053-Melodic-Plucked Muted 02         notas= 17 compases=1 intervalos=[0, 7, 10, 12, 15, 17, 19, 21] vel=85-106
+054-Melodic-Rhythmic Echo 01         notas=  7 compases=1 intervalos=[0] vel=34-111
+055-Melodic-Rhythmic Echo 02         notas=  6 compases=1 intervalos=[0] vel=21-114
+056-Bass-Rhythm 01                   notas= 18 compases=2 intervalos=[0, 5, 7, 10, 12] vel=74-111
+057-Bass-Rhythm 02                   notas=  4 compases=1 intervalos=[0] vel=85-105
+058-Bass-Rhythm 03                   notas=  6 compases=1 intervalos=[0] vel=78-99
+059-Bass-Rhythm 04                   notas=  7 compases=2 intervalos=[0] vel=79-106
+060-Bass-Rhythm 05                   notas=  3 compases=1 intervalos=[0, 7, 10] vel=99-102
+061-Bass-Slap 01                     notas= 12 compases=1 intervalos=[0, 12] vel=89-110
+062-Bass-Slap 02                     notas= 16 compases=1 intervalos=[0, 2, 12, 14] vel=54-106
+063-Bass-Slap 03                     notas= 11 compases=1 intervalos=[0, 10, 12] vel=42-112
+064-Bass-SynBass 01                  notas= 13 compases=1 intervalos=[0, 12] vel=44-118
+065-Bass-SynBass 02                  notas= 16 compases=1 intervalos=[0, 12] vel=54-109
+066-Bass-SynBass 03                  notas=  9 compases=1 intervalos=[0, 12] vel=56-97
+067-Bass-SynBass 04                  notas=  5 compases=1 intervalos=[0] vel=75-102
+068-Bass-SynBass 05                  notas= 16 compases=1 intervalos=[0, 12] vel=50-109
+069-Bass-Synth Dance 01              notas=  7 compases=3 intervalos=[0, 3, 5] vel=81-94
+070-Bass-Synth Dance 02              notas= 15 compases=3 intervalos=[0, 2, 5] vel=88-103
+071-Bass-Synth Dance 03              notas= 17 compases=3 intervalos=[0] vel=66-88
+072-Bass-Synth Dance 04              notas= 13 compases=2 intervalos=[0, 1, 3, 12, 13, 15] vel=56-108
+073-Bass-Synth Dance 05              notas=  8 compases=1 intervalos=[0] vel=75-106
+074-Bass-Synth Eighties 01           notas= 25 compases=4 intervalos=[0, 1, 4, 5, 8] vel=65-121
+075-Bass-Synth Eighties 02           notas= 52 compases=4 intervalos=[0, 10, 12] vel=36-95
+076-Bass-Synth Eighties 03           notas= 36 compases=4 intervalos=[0, 3, 5, 7, 12] vel=45-109
+077-Bass-Synth Eighties 04           notas= 52 compases=4 intervalos=[0, 12] vel=53-109
+078-Bass-Synth Hip Hop 01            notas= 10 compases=4 intervalos=[0, 3, 7] vel=96-107
+079-Bass-Synth Hip Hop 02            notas=  6 compases=1 intervalos=[0, 7, 10, 12] vel=100-113

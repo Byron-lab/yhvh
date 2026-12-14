@@ -23,3 +23,8 @@ Dossier de trabajo para la **VIII edición del Programa de Incentivos a la Músi
 - El patrón de esa categoría es **fusión de material propio sostenida por investigación y oficio compositivo** (Ecuameica, Jazçur Quartet, Chonta Madre). Nadie ha trabajado con material amazónico shuar/achuar: el espacio está libre.
 - El jurado es **internacional y de industria**; el de esta categoría en el PIM VI fueron **dos pianistas-compositores-arregladores de jazz y orquesta** (Alex Mercado, Adrian Werum). SAYCE declara que elige «sin importar trayectoria ni popularidad»: **la maqueta y la solidez compositiva cargan con todo el peso**.
 - Para Mattú Arú: categoría **Jazz/Académico/Experimental**, aplicar a **3.000** con presupuesto partido, y poner al frente los **acuerdos de coautoría con los cantores shuar y achuar** — es el argumento que mejor le habla a una sociedad de gestión de derechos.
+
+
+## Akai Force — investigación de sesiones y macros
+
+Ver [`docs/akai-force/`](docs/akai-force/README.md): análisis de los racks de efectos, progresiones y arpegios de fábrica, estructura de sesión para vivo y plantilla propuesta para Mattú Arú.
